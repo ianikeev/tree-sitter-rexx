@@ -1,0 +1,31 @@
+{
+  "grammars": [
+    {
+      "name": "rexx",
+      "camelcase": "Rexx",
+      "scope": "source.rexx",
+      "path": ".",
+      "file-types": [
+        "rex",
+        "rexx",
+        "rxj"
+      ],
+      "highlights": [
+        "queries/highlights.scm"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "0.2.0",
+    "license": "GPL-3.0-or-later",
+    "description": "Rexx grammar for tree-sitter (classic Rexx plus complete ooRexx 5.0 support)",
+    "authors": [
+      {
+        "name": "Igor Anikeev"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/ianikeev/tree-sitter-rexx"
+    }
+  }
+}

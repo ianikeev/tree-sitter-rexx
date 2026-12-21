@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: rexx-lsp
+Version: 0.1.0
+Summary: Language server for Rexx and ooRexx, built on the tree-sitter-rexx grammar
+Author-email: Igor Anikeev <ianikeev@users.noreply.github.com>
+License-Expression: GPL-3.0-or-later
+Project-URL: Homepage, https://github.com/ianikeev/tree-sitter-rexx
+Project-URL: Issues, https://github.com/ianikeev/tree-sitter-rexx/issues
+Keywords: rexx,oorexx,lsp,language-server,tree-sitter,eglot
+Classifier: Development Status :: 4 - Beta
+Classifier: Environment :: Console
+Classifier: Intended Audience :: Developers
+Classifier: Operating System :: POSIX
+Classifier: Programming Language :: Rexx
+Classifier: Programming Language :: Python :: 3 :: Only
+Classifier: Topic :: Software Development :: Code Generators
+Classifier: Topic :: Text Editors :: Integrated Development Environments (IDE)
+Requires-Python: >=3.11
+Requires-Dist: pygls<4,>=3.0
+Requires-Dist: lsprotocol>=2025.0.0
+Requires-Dist: tree-sitter>=0.25
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"

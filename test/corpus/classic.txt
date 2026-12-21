@@ -1,0 +1,909 @@
+==================
+Hello world
+==================
+
+say "Hello, world!"
+
+---
+
+(program
+  (say_instruction
+    (expr
+      (postfix_expr
+        (string)))))
+
+==================
+Nested comments and comments between tokens
+==================
+
+/* outer /* inner */ still outer */
+say /* mid-clause */ "with comment" /* trailing */
+
+---
+
+(program
+  (block_comment)
+  (say_instruction
+    (block_comment)
+    (expr
+      (postfix_expr
+        (string))))
+  (block_comment))
+
+==================
+Strings and literals
+==================
+
+a = 'don''t'
+b = "say ""hi"""
+c = 'C1 2d'x
+d = '010011'b
+e = 3.14e2
+
+---
+
+(program
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (string))
+      (string)))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (string))
+      (string)
+      (string)))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (hex_literal))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (bin_literal))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (number)))))
+
+==================
+Operator precedence
+==================
+
+r = 2 ** 3 ** 2
+s = 1 + 2 * 3
+t = a || 'x' b
+u = (1 + 2) * 3
+v = -2 ** 2
+w = x == y & z
+
+---
+
+(program
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (number))
+      (postfix_expr
+        (number))
+      (postfix_expr
+        (number))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (number))
+      (postfix_expr
+        (number))
+      (postfix_expr
+        (number))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (string))
+      (identifier)))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (number))
+              (postfix_expr
+                (number))))))
+      (postfix_expr
+        (number))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (number))
+      (postfix_expr
+        (number))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (identifier)))))
+
+==================
+IF THEN ELSE
+==================
+
+if a > 1 then
+  say "big"
+else
+  say "small"
+
+if x then say 1; else say 2
+
+if a then if b then say "both"
+
+---
+
+(program
+  (if_statement
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (number)))
+    (then_branch
+      (say_instruction
+        (expr
+          (postfix_expr
+            (string)))))
+    (else_branch
+      (say_instruction
+        (expr
+          (postfix_expr
+            (string))))))
+  (if_statement
+    (expr
+      (postfix_expr
+        (identifier)))
+    (then_branch
+      (say_instruction
+        (expr
+          (postfix_expr
+            (number)))))
+    (else_branch
+      (say_instruction
+        (expr
+          (postfix_expr
+            (number))))))
+  (if_statement
+    (expr
+      (postfix_expr
+        (identifier)))
+    (then_branch
+      (if_statement
+        (expr
+          (postfix_expr
+            (identifier)))
+        (then_branch
+          (say_instruction
+            (expr
+              (postfix_expr
+                (string)))))))))
+
+==================
+DO count and DO FOR
+==================
+
+do 5
+  nop
+end
+
+do i = 1 to 10 by 2 for 3
+  say i
+end i
+
+---
+
+(program
+  (do_block
+    (do_count
+      (expr
+        (postfix_expr
+          (number))))
+    (nop_instruction))
+  (do_block
+    (loop_control
+      name: (identifier)
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number))))
+    (say_instruction
+      (expr
+        (postfix_expr
+          (identifier))))
+    end_name: (identifier)))
+
+==================
+DO WHILE UNTIL FOREVER LEAVE
+==================
+
+do while a < 10
+  leave
+end
+
+do forever
+  if done then leave
+end
+
+do until b
+  say "once"
+end
+
+---
+
+(program
+  (do_block
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (number)))
+    (leave_instruction))
+  (do_block
+    (if_statement
+      (expr
+        (postfix_expr
+          (identifier)))
+      (then_branch
+        (leave_instruction))))
+  (do_block
+    (expr
+      (postfix_expr
+        (identifier)))
+    (say_instruction
+      (expr
+        (postfix_expr
+          (string))))))
+
+==================
+SELECT WHEN OTHERWISE
+==================
+
+select
+  when a = 1 then say "one"
+  when a = 2 then do
+    say "two"
+  end
+  otherwise say "many"
+end
+
+---
+
+(program
+  (select_statement
+    (when_clause
+      (expr
+        (postfix_expr
+          (identifier))
+        (postfix_expr
+          (number)))
+      (say_instruction
+        (expr
+          (postfix_expr
+            (string)))))
+    (when_clause
+      (expr
+        (postfix_expr
+          (identifier))
+        (postfix_expr
+          (number)))
+      (do_block
+        (say_instruction
+          (expr
+            (postfix_expr
+              (string))))))
+    (otherwise_clause
+      (say_instruction
+        (expr
+          (postfix_expr
+            (string)))))))
+
+==================
+PARSE with templates
+==================
+
+parse arg a, b
+parse upper var text first rest
+parse value "a-b-c" with part1 '-' part2
+parse pull x . y
+parse version v
+parse source sys
+parse linein line
+
+---
+
+(program
+  (parse_instruction
+    (parse_template
+      (identifier)
+      (identifier)))
+  (parse_instruction
+    (identifier)
+    (parse_template
+      (identifier)
+      (identifier)))
+  (parse_instruction
+    (expr
+      (postfix_expr
+        (string)))
+    (parse_template
+      (identifier)
+      (string)
+      (identifier)))
+  (parse_instruction
+    (parse_template
+      (identifier)
+      (placeholder)
+      (identifier)))
+  (parse_instruction
+    (parse_template
+      (identifier)))
+  (parse_instruction
+    (parse_template
+      (identifier)))
+  (parse_instruction
+    (parse_template
+      (identifier))))
+
+==================
+PARSE positional templates
+==================
+
+parse var s =5 word1 +3 word2 -2 word3
+
+---
+
+(program
+  (parse_instruction
+    (identifier)
+    (parse_template
+      (positional
+        (number))
+      (identifier)
+      (positional
+        (number))
+      (identifier)
+      (positional
+        (number))
+      (identifier))))
+
+==================
+CALL
+==================
+
+call myfunc 1, 2, 'three'
+call (routine_name) a
+call on error name cleanup
+call off novalue
+call on halt
+
+---
+
+(program
+  (call_instruction
+    (identifier)
+    (call_args
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (string)))))
+  (call_instruction
+    (dynamic_name
+      (expr
+        (postfix_expr
+          (identifier))))
+    (call_args
+      (expr
+        (postfix_expr
+          (identifier)))))
+  (call_instruction
+    (condition)
+    (identifier))
+  (call_instruction
+    (condition))
+  (call_instruction
+    (condition)))
+
+==================
+SIGNAL and labels
+==================
+
+signal cleanup
+signal on error name bail
+signal off failure
+signal value where_to
+
+cleanup:
+exit
+
+bail:
+exit 9
+
+---
+
+(program
+  (signal_instruction
+    (identifier))
+  (signal_instruction
+    (condition)
+    (identifier))
+  (signal_instruction
+    (condition))
+  (signal_instruction
+    (expr
+      (postfix_expr
+        (identifier))))
+  (label
+    name: (identifier))
+  (exit_instruction)
+  (label
+    name: (identifier))
+  (exit_instruction
+    (expr
+      (postfix_expr
+        (number)))))
+
+==================
+PROCEDURE EXPOSE
+==================
+
+myfunc: procedure expose a b. (stem)
+  return a + b.1
+
+---
+
+(program
+  (label
+    name: (identifier))
+  (procedure_instruction
+    (identifier)
+    (identifier)
+    (identifier))
+  (return_instruction
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (identifier)))))
+
+==================
+NUMERIC and TRACE
+==================
+
+numeric digits 50
+numeric fuzz 3
+numeric form scientific
+trace off
+trace ?i
+trace "results"
+
+---
+
+(program
+  (numeric_instruction
+    (expr
+      (postfix_expr
+        (number))))
+  (numeric_instruction
+    (expr
+      (postfix_expr
+        (number))))
+  (numeric_instruction)
+  (trace_instruction
+    (trace_setting))
+  (trace_instruction
+    (trace_setting))
+  (trace_instruction
+    (string)))
+
+==================
+ADDRESS
+==================
+
+address
+address cms
+address system 'dir /w'
+address value cmdenv
+address tso with output stem out.
+address value env with input stem in. error stream 'err'
+
+---
+
+(program
+  (address_instruction)
+  (address_instruction
+    (address_env
+      (identifier)))
+  (address_instruction
+    (address_env
+      (identifier)))
+  (command
+    (string))
+  (address_instruction
+    (expr
+      (postfix_expr
+        (identifier))))
+  (address_instruction
+    (address_env
+      (identifier))
+    (address_with
+      (address_redirect
+        (identifier))))
+  (address_instruction
+    (expr
+      (postfix_expr
+        (identifier)))
+    (address_with
+      (address_redirect
+        (identifier))
+      (address_redirect
+        (string)))))
+
+==================
+INTERPRET DROP UPPER EXIT RETURN PUSH QUEUE
+==================
+
+interpret 'say "dynamic"'
+drop a b. (listvar)
+upper first second
+exit
+return
+push "bottom"
+queue "top"
+
+---
+
+(program
+  (interpret_instruction
+    (expr
+      (postfix_expr
+        (string))))
+  (drop_instruction
+    (identifier)
+    (identifier)
+    (identifier))
+  (upper_instruction
+    (identifier)
+    (identifier))
+  (exit_instruction)
+  (return_instruction)
+  (push_instruction
+    (expr
+      (postfix_expr
+        (string))))
+  (queue_instruction
+    (expr
+      (postfix_expr
+        (string)))))
+
+==================
+ITERATE and LEAVE in loops
+==================
+
+do i = 1 to 10
+  if i // 2 = 0 then iterate
+  if i > 7 then leave
+  say i
+end
+
+---
+
+(program
+  (do_block
+    (loop_control
+      name: (identifier)
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number))))
+    (if_statement
+      (expr
+        (postfix_expr
+          (identifier))
+        (postfix_expr
+          (number))
+        (postfix_expr
+          (number)))
+      (then_branch
+        (iterate_instruction)))
+    (if_statement
+      (expr
+        (postfix_expr
+          (identifier))
+        (postfix_expr
+          (number)))
+      (then_branch
+        (leave_instruction)))
+    (say_instruction
+      (expr
+        (postfix_expr
+          (identifier))))))
+
+==================
+External commands
+==================
+
+dir /w
+"regina" script.rex
+ls -l "file with spaces"
+
+---
+
+(program
+  (command
+    (identifier)
+    (identifier))
+  (command
+    (string)
+    (identifier))
+  (command
+    (identifier)
+    (identifier)
+    (string)))
+
+==================
+Line continuation and semicolons
+==================
+
+call myfunc 1,
+     2
+a = 1; b = 2; say a + b
+
+---
+
+(program
+  (call_instruction
+    (identifier)
+    (call_args
+      (expr
+        (postfix_expr
+          (number))
+        (comma_newline)
+        (number))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (number))))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (identifier)))))
+
+==================
+Compound symbols, stems and dot classes
+==================
+
+foo.bar.1 = "value"
+stem. = 0
+x = .nil
+y = foo.1.2
+
+---
+
+(program
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (string))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier)))))
+
+==================
+Function calls
+==================
+
+n = length(s)
+m = substr(s, 2, 3)
+k = pos('x', s, 4)
+say date('w') time('L')
+
+---
+
+(program
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier)
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (identifier))))))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier)
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (identifier)))
+            (expr
+              (postfix_expr
+                (number)))
+            (expr
+              (postfix_expr
+                (number))))))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier)
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (string)))
+            (expr
+              (postfix_expr
+                (identifier)))
+            (expr
+              (postfix_expr
+                (number))))))))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (identifier)
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (string))))))
+      (identifier)
+      (paren_or_args
+        (args_inner
+          (expr
+            (postfix_expr
+              (string))))))))
+
+==================
+Unterminated string is an error
+==================
+
+say 'oops
+
+---
+
+(program
+  (say_instruction)
+  (ERROR
+    (UNEXPECTED '\n')))
+
+==================
+OPTIONS instruction and NUMERIC FORM VALUE
+==================
+
+options 'ETMODE'
+options etmode space
+numeric form value 10
+numeric digits digits() + 2
+parse upper caseless pull answer
+
+---
+
+(program
+  (options_instruction
+    (expr
+      (postfix_expr
+        (string))))
+  (options_instruction
+    (expr
+      (postfix_expr
+        (identifier))
+      (identifier)))
+  (numeric_instruction
+    (expr
+      (postfix_expr
+        (number))))
+  (numeric_instruction
+    (expr
+      (postfix_expr
+        (identifier)
+        (paren_or_args))
+      (postfix_expr
+        (number))))
+  (parse_instruction
+    (parse_template
+      (identifier))))
+
+==================
+ADDRESS WITH redirection
+==================
+
+address tso with output stem out.
+address system with input stem in. output stream 'log' error normal
+address value env with output stream 'f' append
+address with error stem e.
+
+---
+
+(program
+  (address_instruction
+    (address_env
+      (identifier))
+    (address_with
+      (address_redirect
+        (identifier))))
+  (address_instruction
+    (address_env
+      (identifier))
+    (address_with
+      (address_redirect
+        (identifier))
+      (address_redirect
+        (string))
+      (address_redirect)))
+  (address_instruction
+    (expr
+      (postfix_expr
+        (identifier)))
+    (address_with
+      (address_redirect
+        (string))))
+  (address_instruction
+    (address_with
+      (address_redirect
+        (identifier)))))

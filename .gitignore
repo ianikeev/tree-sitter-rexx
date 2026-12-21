@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Generated parser artefacts are committed on purpose so that Emacs's
+# treesit can compile the grammar from a plain checkout without the
+# tree-sitter CLI.
+
+/target/
+*.so
+*.wasm
+*.dll
+node_modules/
+package-lock.json
+# editor and OS noise
+*~
+\#*\#
+.DS_Store

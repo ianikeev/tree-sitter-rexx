@@ -1,0 +1,1133 @@
+==================
+ooRexx directives
+==================
+
+::class "Account" public
+::method init
+  expose balance
+  balance = 0
+::method deposit
+  use arg amount
+  balance = balance + amount
+::routine helper public
+  return 1
+::attribute balance get private
+::constant limit 1000
+::options nosource
+::requires "utility.cls"
+
+---
+
+(program
+  (class_directive
+    name: (string))
+  (method_directive
+    name: (identifier))
+  (expose_instruction
+    (identifier))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (number))))
+  (method_directive
+    name: (identifier))
+  (use_instruction
+    (use_arg_list
+      (use_arg_item
+        target: (use_arg_target
+          (identifier)))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (identifier))))
+  (routine_directive
+    name: (identifier))
+  (return_instruction
+    (expr
+      (postfix_expr
+        (number))))
+  (attribute_directive
+    name: (identifier))
+  (constant_directive
+    name: (identifier)
+    (number))
+  (options_directive)
+  (requires_directive
+    name: (string)))
+
+==================
+Message sends and indexing
+==================
+
+say .account~new~deposit(100)
+box = .array~new
+box[1] = "first"
+v = box[1, 2]
+s = "abc"~upper
+q = obj~~method
+r = .nil~foo
+
+---
+
+(program
+  (say_instruction
+    (expr
+      (postfix_expr
+        (identifier)
+        (message_part
+          (identifier))
+        (message_part
+          (identifier))
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (number))))))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier)
+        (message_part
+          (identifier)))))
+  (assignment
+    name: (message_assignment
+      (identifier)
+      (index_list
+        (expr
+          (postfix_expr
+            (number)))))
+    value: (expr
+      (postfix_expr
+        (string))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier)
+        (index_list
+          (expr
+            (postfix_expr
+              (number)))
+          (expr
+            (postfix_expr
+              (number)))))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (string)
+        (message_part
+          (identifier)))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier)
+        (message_part
+          (identifier)))))
+  (assignment
+    name: (identifier)
+    value: (expr
+      (postfix_expr
+        (identifier)
+        (message_part
+          (identifier))))))
+
+==================
+Message assignment
+==================
+
+obj~count = 42
+box[1] = 'x'
+
+---
+
+(program
+  (assignment
+    name: (message_assignment
+      (identifier)
+      (message_part
+        (identifier)))
+    value: (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    name: (message_assignment
+      (identifier)
+      (index_list
+        (expr
+          (postfix_expr
+            (number)))))
+    value: (expr
+      (postfix_expr
+        (string)))))
+
+==================
+USE ARG RAISE REPLY
+==================
+
+::method run
+  use strict arg a, b
+  if a > b then reply a
+  raise syntax 40.3 description "bad"
+  raise user mycond additional extra_info
+
+---
+
+(program
+  (method_directive
+    (identifier))
+  (use_instruction
+    (use_arg_list
+      (use_arg_item
+        (use_arg_target
+          (identifier)))
+      (use_arg_item
+        (use_arg_target
+          (identifier)))))
+  (if_statement
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (identifier)))
+    (then_branch
+      (reply_instruction
+        (expr
+          (postfix_expr
+            (identifier))))))
+  (raise_instruction
+    (raise_specifier
+      (expr
+        (postfix_expr
+          (number))))
+    (raise_option
+      (expr
+        (postfix_expr
+          (string)))))
+  (raise_instruction
+    (raise_specifier
+      (identifier))
+    (raise_option
+      (expr
+        (postfix_expr
+          (identifier))))))
+
+==================
+ooRexx class hierarchy directives
+==================
+
+::class Rectangle public subclass Shape abstract
+::class OrderedSet mixinclass Collection
+::class FastList subclass List metaclass Metaclass
+::class Point subclass Point2d inherit Comparable Serializable
+::class Secret private
+::method init
+  expose x y
+  use arg x = 0, y = 0
+
+---
+
+(program
+  (class_directive
+    (identifier)
+    (identifier))
+  (class_directive
+    (identifier)
+    (identifier))
+  (class_directive
+    (identifier)
+    (identifier)
+    (identifier))
+  (class_directive
+    (identifier)
+    (identifier)
+    (identifier)
+    (identifier))
+  (class_directive
+    (identifier))
+  (method_directive
+    (identifier))
+  (expose_instruction
+    (identifier)
+    (identifier))
+  (use_instruction
+    (use_arg_list
+      (use_arg_item
+        (use_arg_target
+          (identifier))
+        (expr
+          (postfix_expr
+            (number))))
+      (use_arg_item
+        (use_arg_target
+          (identifier))
+        (expr
+          (postfix_expr
+            (number)))))))
+
+==================
+ooRexx ::ATTRIBUTE and ::CONSTANT
+==================
+
+::class Config public
+::attribute size get private set protected class
+::attribute name external "LIBRARY cfglib"
+::attribute owner get external "LIBRARY cfglib GetOwner"
+::constant pi 3.14159265
+::constant author "Igor Anikeev"
+::constant absolute_zero -273.15
+::constant primes (2, 3, 5, 7, 11)
+::constant e (rxcalcexp(1))
+::constant caseless
+
+---
+
+(program
+  (class_directive
+    (identifier))
+  (attribute_directive
+    (identifier))
+  (attribute_directive
+    (identifier)
+    (external_spec
+      (string)))
+  (attribute_directive
+    (identifier)
+    (external_spec
+      (string)))
+  (constant_directive
+    (identifier)
+    (number))
+  (constant_directive
+    (identifier)
+    (string))
+  (constant_directive
+    (identifier)
+    (number))
+  (constant_directive
+    (identifier)
+    (paren_or_args
+      (args_inner
+        (expr
+          (postfix_expr
+            (number)))
+        (expr
+          (postfix_expr
+            (number)))
+        (expr
+          (postfix_expr
+            (number)))
+        (expr
+          (postfix_expr
+            (number)))
+        (expr
+          (postfix_expr
+            (number))))))
+  (constant_directive
+    (identifier)
+    (paren_or_args
+      (args_inner
+        (expr
+          (postfix_expr
+            (identifier)
+            (paren_or_args
+              (args_inner
+                (expr
+                  (postfix_expr
+                    (number))))))))))
+  (constant_directive
+    (identifier)))
+
+==================
+ooRexx ::ROUTINE and ::REQUIRES
+==================
+
+::routine RxCalcPi external "LIBRARY rxmath"
+::routine Pi external "LIBRARY rxmath RxCalcPi"
+::routine SQLLoadFuncs external "REGISTERED rexxsql SQLLoadFuncs"
+::routine helper private
+  return 1
+::requires "utility.cls"
+::requires rxmath library
+::requires "myns.pkg" namespace mynamespace
+
+---
+
+(program
+  (routine_directive
+    (identifier)
+    (external_spec
+      (string)))
+  (routine_directive
+    (identifier)
+    (external_spec
+      (string)))
+  (routine_directive
+    (identifier)
+    (external_spec
+      (string)))
+  (routine_directive
+    (identifier))
+  (return_instruction
+    (expr
+      (postfix_expr
+        (number))))
+  (requires_directive
+    (string))
+  (requires_directive
+    (identifier))
+  (requires_directive
+    (string)
+    (identifier)))
+
+==================
+ooRexx ::OPTIONS and ::ANNOTATE
+==================
+
+::options digits 20 fuzz 2 form scientific trace results
+::options all condition prolog nosource
+::options nostring syntax noprolog
+::annotate package author "B. Fox"
+::annotate class Command languageLevel "6.05" maxParms 2
+::annotate method init version 100
+::annotate attribute address os "unix windows"
+
+---
+
+(program
+  (options_directive
+    (number)
+    (number)
+    (trace_setting))
+  (options_directive)
+  (options_directive)
+  (annotate_directive
+    (identifier)
+    (annotate_value
+      (string)))
+  (annotate_directive
+    (identifier)
+    (identifier)
+    (annotate_value
+      (string))
+    (identifier)
+    (annotate_value
+      (number)))
+  (annotate_directive
+    (identifier)
+    (identifier)
+    (annotate_value
+      (number)))
+  (annotate_directive
+    (identifier)
+    (identifier)
+    (annotate_value
+      (string))))
+
+==================
+ooRexx ::RESOURCE directive
+==================
+
+::resource greyCat
+La nuit, tous les chats sont gris
+::END
+::class After
+::method m
+  say .resources~here
+::resource "brown fox" end "-"
+The quick brown fox jumps over the lazy dog
+---------------------------------
+
+(program
+  (resource_directive
+    (identifier)
+    (resource_body))
+  (class_directive
+    (identifier))
+  (method_directive
+    (identifier))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (identifier)
+        (message_part
+          (identifier)))))
+  (resource_directive
+    (string)
+    (string)
+    (resource_body)))
+
+==================
+ooRexx USE ARG and USE LOCAL
+==================
+
+::method run
+  use strict arg a, b = 4, ...
+  use arg name, myArray[1], myDirectory~name
+  use local counter total
+  say a + b
+
+---
+
+(program
+  (method_directive
+    (identifier))
+  (use_instruction
+    (use_arg_list
+      (use_arg_item
+        (use_arg_target
+          (identifier)))
+      (use_arg_item
+        (use_arg_target
+          (identifier))
+        (expr
+          (postfix_expr
+            (number))))
+      (use_arg_item
+        (use_arg_target
+          (identifier)))))
+  (use_instruction
+    (use_arg_list
+      (use_arg_item
+        (use_arg_target
+          (identifier)))
+      (use_arg_item
+        (use_arg_target
+          (message_assignment
+            (identifier)
+            (index_list
+              (expr
+                (postfix_expr
+                  (number)))))))
+      (use_arg_item
+        (use_arg_target
+          (message_assignment
+            (identifier)
+            (message_part
+              (identifier)))))))
+  (use_instruction
+    (identifier)
+    (identifier))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (identifier)))))
+
+==================
+ooRexx EXPOSE and GUARD
+==================
+
+::method d
+  expose z c. d. (stem)
+  guard on when z > 0, z < 10
+  self~c
+  guard off when z = 0
+  guard
+
+---
+
+(program
+  (method_directive
+    (identifier))
+  (expose_instruction
+    (identifier)
+    (identifier)
+    (identifier)
+    (identifier))
+  (guard_instruction
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (number)))
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (number))))
+  (command
+    (identifier)
+    (identifier))
+  (guard_instruction
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (number))))
+  (guard_instruction))
+
+==================
+ooRexx RAISE
+==================
+
+::method check
+  use arg n
+  if n < 0 then raise syntax 40.12 array (1, n) description "negative"
+  raise user badvalue additional extra description "oops" exit 5
+  raise error return
+  raise halt
+  raise lostdigits
+  raise nomethod "walk"
+  raise notready
+  raise novalue
+  raise failure 99
+  raise propagate
+  raise syntax 40
+
+---
+
+(program
+  (method_directive
+    (identifier))
+  (use_instruction
+    (use_arg_list
+      (use_arg_item
+        (use_arg_target
+          (identifier)))))
+  (if_statement
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (number)))
+    (then_branch
+      (raise_instruction
+        (raise_specifier
+          (expr
+            (postfix_expr
+              (number))))
+        (raise_option
+          (paren_or_args
+            (args_inner
+              (expr
+                (postfix_expr
+                  (number)))
+              (expr
+                (postfix_expr
+                  (identifier))))))
+        (raise_option
+          (expr
+            (postfix_expr
+              (string)))))))
+  (raise_instruction
+    (raise_specifier
+      (identifier))
+    (raise_option
+      (expr
+        (postfix_expr
+          (identifier))))
+    (raise_option
+      (expr
+        (postfix_expr
+          (string))))
+    (raise_option
+      (expr
+        (postfix_expr
+          (number)))))
+  (raise_instruction
+    (raise_specifier)
+    (raise_option))
+  (raise_instruction
+    (raise_specifier))
+  (raise_instruction
+    (raise_specifier))
+  (raise_instruction
+    (raise_specifier
+      (string)))
+  (raise_instruction
+    (raise_specifier))
+  (raise_instruction
+    (raise_specifier))
+  (raise_instruction
+    (raise_specifier
+      (expr
+        (postfix_expr
+          (number)))))
+  (raise_instruction
+    (raise_specifier))
+  (raise_instruction
+    (raise_specifier
+      (expr
+        (postfix_expr
+          (number))))))
+
+==================
+ooRexx FORWARD
+==================
+
+::method unknown
+  use arg msg, args
+  forward to (self~string) message (msg) arguments (args)
+::method init
+  forward class (super) continue
+  type = "Savings"
+::method passthru
+  forward array (1, 2)
+  forward continue
+
+---
+
+(program
+  (method_directive
+    (identifier))
+  (use_instruction
+    (use_arg_list
+      (use_arg_item
+        (use_arg_target
+          (identifier)))
+      (use_arg_item
+        (use_arg_target
+          (identifier)))))
+  (forward_instruction
+    (expr
+      (postfix_expr
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (identifier)
+                (message_part
+                  (identifier))))))))
+    (expr
+      (postfix_expr
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (identifier)))))))
+    (expr
+      (postfix_expr
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (identifier))))))))
+  (method_directive
+    (identifier))
+  (forward_instruction
+    (expr
+      (postfix_expr
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (identifier))))))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (string))))
+  (method_directive
+    (identifier))
+  (forward_instruction
+    (paren_or_args
+      (args_inner
+        (expr
+          (postfix_expr
+            (number)))
+        (expr
+          (postfix_expr
+            (number))))))
+  (forward_instruction))
+
+==================
+ooRexx LOOP with LABEL COUNTER and OVER
+==================
+
+loop 5
+  say "hello"
+end
+loop label outer i = 1 to 10 by 2
+  if i > 5 then do label inner
+    if a = b then leave inner
+    if c = b then iterate outer
+  end inner
+end outer
+loop forever
+  leave
+end
+do counter ct x = -0.3 to 0.4 by 0.2
+  say ct x
+end
+do with index ix item it over supplier~allitems
+  say ix it
+end
+do v over collection
+  say v
+end v
+
+---
+
+(program
+  (do_block
+    (do_count
+      (expr
+        (postfix_expr
+          (number))))
+    (say_instruction
+      (expr
+        (postfix_expr
+          (string)))))
+  (do_block
+    (identifier)
+    (loop_control
+      (identifier)
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number))))
+    (if_statement
+      (expr
+        (postfix_expr
+          (identifier))
+        (postfix_expr
+          (number)))
+      (then_branch
+        (do_block
+          (identifier)
+          (if_statement
+            (expr
+              (postfix_expr
+                (identifier))
+              (postfix_expr
+                (identifier)))
+            (then_branch
+              (leave_instruction
+                (identifier))))
+          (if_statement
+            (expr
+              (postfix_expr
+                (identifier))
+              (postfix_expr
+                (identifier)))
+            (then_branch
+              (iterate_instruction
+                (identifier))))
+          (identifier))))
+    (identifier))
+  (do_block
+    (leave_instruction))
+  (do_block
+    (identifier)
+    (loop_control
+      (identifier)
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number))))
+    (say_instruction
+      (expr
+        (postfix_expr
+          (identifier))
+        (identifier))))
+  (do_block
+    (with_over_clause
+      (identifier)
+      (identifier)
+      (expr
+        (postfix_expr
+          (identifier)
+          (message_part
+            (identifier)))))
+    (say_instruction
+      (expr
+        (postfix_expr
+          (identifier))
+        (identifier))))
+  (do_block
+    (do_count
+      (expr
+        (postfix_expr
+          (identifier))))
+    (expr
+      (postfix_expr
+        (identifier)))
+    (say_instruction
+      (expr
+        (postfix_expr
+          (identifier))))
+    (identifier)))
+
+==================
+ooRexx message sends with :super
+==================
+
+::method init
+  self~init:super
+  self~init:super(balance)
+  return self~type:super "(savings)"
+::method demo
+  team~~insert("Jane")~~insert("Joe")
+  say "ESCAPE"~pos("E")
+  account = .object~subclass("Account")~~inherit(.persistent)
+  board[1, 2] = .nil
+  if .nil = board[1] then say .false
+  x = myarray[1, 2, 3]
+  empty = table[]
+
+---
+
+(program
+  (method_directive
+    (identifier))
+  (message_assignment
+    (identifier)
+    (message_part
+      (identifier)
+      (identifier)))
+  (message_assignment
+    (identifier)
+    (message_part
+      (identifier)
+      (identifier)
+      (paren_or_args
+        (args_inner
+          (expr
+            (postfix_expr
+              (identifier)))))))
+  (return_instruction
+    (expr
+      (postfix_expr
+        (identifier)
+        (message_part
+          (identifier)
+          (identifier)))
+      (string)))
+  (method_directive
+    (identifier))
+  (message_assignment
+    (identifier)
+    (message_part
+      (identifier)
+      (paren_or_args
+        (args_inner
+          (expr
+            (postfix_expr
+              (string))))))
+    (message_part
+      (identifier)
+      (paren_or_args
+        (args_inner
+          (expr
+            (postfix_expr
+              (string)))))))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (string)
+        (message_part
+          (identifier))
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (string))))))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (identifier)
+        (message_part
+          (identifier))
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (string)))))
+        (message_part
+          (identifier))
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (identifier))))))))
+  (assignment
+    (message_assignment
+      (identifier)
+      (index_list
+        (expr
+          (postfix_expr
+            (number)))
+        (expr
+          (postfix_expr
+            (number)))))
+    (expr
+      (postfix_expr
+        (identifier))))
+  (if_statement
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (identifier)
+        (index_list
+          (expr
+            (postfix_expr
+              (number))))))
+    (then_branch
+      (say_instruction
+        (expr
+          (postfix_expr
+            (identifier))))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (identifier)
+        (index_list
+          (expr
+            (postfix_expr
+              (number)))
+          (expr
+            (postfix_expr
+              (number)))
+          (expr
+            (postfix_expr
+              (number)))))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (identifier)
+        (index_list)))))
+
+==================
+ooRexx extended assignments
+==================
+
+a += 1
+b -= 2
+c *= 3
+d /= 4
+e %= 5
+f //= 6
+g ||= 7
+h &= 8
+i |= 9
+j &&= 10
+k **= 11
+table[i] += 1
+person~age = 39
+matrix[2, 3] = 0
+s[5, 1] ||= "="
+
+---
+
+(program
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (message_assignment
+      (identifier)
+      (index_list
+        (expr
+          (postfix_expr
+            (identifier)))))
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (message_assignment
+      (identifier)
+      (message_part
+        (identifier)))
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (message_assignment
+      (identifier)
+      (index_list
+        (expr
+          (postfix_expr
+            (number)))
+        (expr
+          (postfix_expr
+            (number)))))
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (message_assignment
+      (identifier)
+      (index_list
+        (expr
+          (postfix_expr
+            (number)))
+        (expr
+          (postfix_expr
+            (number)))))
+    (expr
+      (postfix_expr
+        (string)))))

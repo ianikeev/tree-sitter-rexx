@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+# Build system: the package builds entirely from this lsp/ directory,
+# so `pip install git+https://...#subdirectory=lsp` works from a
+# repository checkout as well as from an sdist.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rexx-lsp"
+version = "0.1.0"
+description = "Language server for Rexx and ooRexx, built on the tree-sitter-rexx grammar"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+authors = [
+    { name = "Igor Anikeev", email = "ianikeev@users.noreply.github.com" },
+]
+keywords = ["rexx", "oorexx", "lsp", "language-server", "tree-sitter", "eglot"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: POSIX",
+    "Programming Language :: Rexx",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Code Generators",
+    "Topic :: Text Editors :: Integrated Development Environments (IDE)",
+]
+dependencies = [
+    "pygls>=3.0,<4",
+    "lsprotocol>=2025.0.0",
+    "tree-sitter>=0.25",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+]
+
+[project.urls]
+Homepage = "https://github.com/ianikeev/tree-sitter-rexx"
+Issues = "https://github.com/ianikeev/tree-sitter-rexx/issues"
+
+[project.scripts]
+rexx-lsp = "rexx_lsp.__main__:main"
+
+[tool.setuptools]
+packages = ["rexx_lsp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

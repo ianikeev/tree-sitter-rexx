@@ -1,0 +1,36 @@
+{
+  "name": "tree-sitter-rexx",
+  "version": "0.3.0",
+  "description": "Rexx grammar for tree-sitter (classic Rexx plus complete ooRexx 5.0 support) with the rexx-lsp language server",
+  "license": "GPL-3.0-or-later",
+  "author": "Igor Anikeev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ianikeev/tree-sitter-rexx"
+  },
+  "keywords": [
+    "tree-sitter",
+    "rexx",
+    "oorexx",
+    "regina",
+    "grammar",
+    "parser"
+  ],
+  "files": [
+    "grammar.js",
+    "src/",
+    "queries/",
+    "tree-sitter.json"
+  ],
+  "tree-sitter": [
+    {
+      "scope": "source.rexx",
+      "file-types": [
+        "rex",
+        "rexx",
+        "rxj"
+      ],
+      "highlights": "queries/highlights.scm"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Known, accepted divergences between tree-sitter-rexx and Regina's own
+# parser.  One extended regex per line; a file whose *path* matches is
+# exempt from the regina-diff verdict.
+#
+# 1. Rexx has no reserved words, so files that assign to a variable
+#    named exactly like an instruction keyword AT STATEMENT POSITION
+#    (`signal = ...`, `exit = ...`, `say = ...`) hit the documented
+#    contextual-keyword limitation: a clause starting with a keyword is
+#    always parsed as that instruction.  v0.2 fixed the loop-internal
+#    cases (`do loop = 1`, `do count`, `end loop`, keyword words inside
+#    expressions and templates), but Regina's own block.rexx stress
+#    file still trips on statement-position assignments:
+^.*block\.rexx$
+#
+# 2. ooRexx-only files (::CLASS, ::METHOD, ... directives).  Regina is a
+#    classic-Rexx interpreter and rejects the `::` directives with
+#    "Error 20: Name expected"; the grammar parses them correctly.  Use
+#    an ooRexx interpreter (`make oorexx-diff`) for these files:
+^.*account\.cls\.rex$
+^.*oo-shapes\.cls\.rex$
