@@ -36,10 +36,6 @@ the editor — Emacs — not in the grammar file.)
 | Regina Rexx interpreter (Mark Hessling, regina-rexx) | **GNU LGPL v2.0** (SourceForge project page: "GNU Library or Lesser General Public License version 2.0 (LGPLv2)") | *external test oracle*: `scripts/regina-diff.sh` and the LSP's optional `--regina-check` run `regina -c FILE /dev/null` and compare parse verdicts.  Not linked, not modified, not redistributed. | **Compatible.**  Running an unmodified interpreter on test inputs is mere execution — the oracle's license does not propagate to this project (no derivative work is created; nothing of Regina is incorporated).  (Note: LGPL-2.0-*only* is not on the FSF's GPL-3 *linking*-compatible list, but that list is irrelevant here because we never link Regina into anything.) |
 | ooRexx interpreter (RexxLA, oorexx.org) | **Common Public License 1.0 OR GNU GPL v2.0** (SourceForge project page lists both) | optional external oracle for ooRexx-only files (`scripts/oorexx-diff.sh`); not linked, not redistributed | **Compatible.**  Same mere-execution reasoning as Regina.  For completeness: CPL 1.0 alone is *not* GPL-3-compatible for code incorporation (FSF license list), but (a) we incorporate nothing from ooRexx, and (b) the GPL-2.0 dual-license alternative exists. |
 | Rexx test corpus files under `corpus-samples/` | classic Rexx benchmark/example programs distributed with Regina, re-typed for parse testing | test fixtures (inputs only) | Fixtures are *data* fed to both parsers; the interesting ones (rexxcps.rexx) exercise parser behaviour.  They are not derivative code of the interpreters. |
-| `pygls` (PyPI) | **Apache-2.0** (repo badge + LICENSE; used here in version 3.x) | runtime dependency of the `rexx-lsp` language server (`lsp/`); installed by the user via pip, not redistributed by this repository | **Compatible.**  Apache-2.0 is GPL-3 compatible. |
-| `lsprotocol` (PyPI) | **MIT** | runtime dependency of `rexx-lsp` (LSP type definitions) | **Compatible.** |
-| `tree-sitter` (PyPI — the Python binding, "py-tree-sitter") | **MIT** | runtime dependency of `rexx-lsp`; loads the same compiled grammar the editor uses | **Compatible.** |
-| `pytest` (PyPI) | **MIT** | dev/test-only dependency of `lsp/` | **Compatible.** |
 
 ## Notes
 
@@ -48,7 +44,7 @@ the editor — Emacs — not in the grammar file.)
   are used only as pass/fail verdicts (exit status), never copied into
   the repository.
 - **Hand-run battery.**  There is no CI service: run
-  `make test && make diff && make lsp-test` before publishing.
+  `make test && make diff` before publishing.
 - If a future version ever *links* a library (e.g. embedding the
   tree-sitter runtime into a distributed binary), revisit this
   document: tree-sitter's MIT licence would still be fine.

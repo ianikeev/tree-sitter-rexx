@@ -16,9 +16,8 @@
 TS      ?= tree-sitter
 SO      := rexx.so
 EMACS_TS_DIR ?= $(HOME)/.emacs.d/tree-sitter
-LSP_PY  ?= python3
 
-.PHONY: help generate test build parse install-emacs regina-diff oorexx-diff diff lsp-test lsp-install clean
+.PHONY: help generate test build parse install-emacs regina-diff oorexx-diff diff clean
 
 help:
 	@echo "tree-sitter-rexx — Rexx grammar for tree-sitter"
@@ -33,8 +32,6 @@ help:
 	@echo "  make oorexx-diff   differential test against ooRexx (skips"
 	@echo "                     gracefully when ooRexx is not installed)"
 	@echo "  make diff          run both differential tests"
-	@echo "  make lsp-test      run the rexx-lsp test suite (pytest)"
-	@echo "  make lsp-install   pip-install the language server (-e lsp/)"
 	@echo "  make clean         remove build artefacts"
 
 generate:
@@ -72,14 +69,6 @@ oorexx-diff: build
 
 # Both interpreters in one go.
 diff: regina-diff oorexx-diff
-
-# Language server: unit tests + wire-level session tests.
-lsp-test:
-	cd lsp && $(LSP_PY) -m pytest
-
-# Install the server editable into the current Python environment.
-lsp-install:
-	$(LSP_PY) -m pip install -e lsp
 
 clean:
 	rm -f $(SO) parser.so
