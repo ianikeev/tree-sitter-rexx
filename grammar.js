@@ -48,6 +48,9 @@
  * Known limitations (documented in README.md):
  *   - ooRexx `--` line comments are not tokenised (ambiguous with the
  *     subtraction operator in classic files),
+ *   - a bare ooRexx instruction word at clause start is interpreted as
+ *     an instruction where that word has a valid instruction form;
+ *     contextual use as a command remains ambiguous,
  *   - `a (b)` is parsed as a function call, not a blank-concatenation of
  *     `a` with `(b)` (tree-sitter is whitespace-insensitive),
  *   - VM/CMS-only instructions (FIND, GET, LOCATE, ...) are not covered,
@@ -109,8 +112,6 @@ module.exports = grammar({
 
   word: $ => $.identifier,
 
-
-
   supertypes: $ => [
     $.clause,
     $._instruction,
@@ -124,10 +125,12 @@ module.exports = grammar({
     // so the following identifier/number may belong to either the
     // COUNTER phrase or the next do-spec item.
     [$._do_spec],
+    [$.assignment, $.loop_control],
   ],
 
   rules: {
     program: $ => repeat(choice($._terminator, $.clause)),
+
 
     _terminator: $ => choice('\n', ';'),
 
@@ -250,8 +253,14 @@ module.exports = grammar({
       $.hex_literal,
       $.bin_literal,
       $.number,
-      $.identifier,
       prec.dynamic(5, kw('LOOP')),
+      $.identifier,
+      kw('USE'),
+      kw('EXPOSE'),
+      kw('GUARD'),
+      kw('RAISE'),
+      kw('FORWARD'),
+      kw('OPTIONS'),
     )),
 
     _additive: $ => prec.left(4, seq(
@@ -274,8 +283,6 @@ module.exports = grammar({
       optional(seq('**', $._unary)),
     )),
 
-    // Primary followed by function-call parentheses, ooRexx message sends
-    // (~) and ooRexx array indexing ([ ]).
     postfix_expr: $ => prec.left(9, seq(
       $._primary,
       repeat(choice(
@@ -291,6 +298,12 @@ module.exports = grammar({
       $.bin_literal,
       $.number,
       $.identifier,
+      kw('USE'),
+      kw('EXPOSE'),
+      kw('GUARD'),
+      kw('RAISE'),
+      kw('FORWARD'),
+      kw('OPTIONS'),
       // `loop` doubles as the ooRexx LOOP-block introducer; inside an
       // expression it must stay an ordinary variable term
       // (`avar.=1.0''loop`).  The dynamic precedence makes the term
@@ -321,13 +334,6 @@ module.exports = grammar({
       ']',
     )),
 
-    // ooRexx message term:  receiver~method[:symbol][(args)]  — the
-    // `:symbol` suffix (usually `:super`) changes the method lookup.
-    // Static precedence 10 beats the reduction of message_assignment
-    // (prec.left(9)) so `obj~m(1) = 5` keeps its argument list, and the
-    // dynamic precedence beats the blank-concatenation continuation
-    // (prec.dynamic(3)) so `obj~m(1)` attaches (1) as the message
-    // argument instead of splitting it off as a concat sibling.
     message_part: $ => prec.left(seq(
       choice('~', '~~'),
       choice($.identifier, $.string),
@@ -335,13 +341,17 @@ module.exports = grammar({
       optional($.paren_or_args),
     )),
 
-    /* ------------------------------------------------------------- *
-     *  Assignments and labels
-     * ------------------------------------------------------------- */
-
-    // ooRexx 5.0 extended assignments:  a += 1  — plus the classic form.
-    assignment: $ => prec(1, seq(
-      field('name', choice($.identifier, $.message_assignment)),
+    assignment: $ => prec(2, seq(
+      field('name', choice(
+        $.identifier,
+        kw('USE'),
+        kw('EXPOSE'),
+        kw('GUARD'),
+        kw('RAISE'),
+        kw('FORWARD'),
+        kw('OPTIONS'),
+        $.message_assignment,
+      )),
       field('op', choice(
         '=', '+=', '-=', '*=', '/=', '%=', '//=',
         '||=', '&=', '|=', '&&=', '**=',
@@ -349,7 +359,6 @@ module.exports = grammar({
       field('value', $.expr),
     )),
 
-    // ooRexx: a~b = 5  /  a[1] = 5
     message_assignment: $ => seq(
       $._plain_primary,
       repeat1(choice(
@@ -358,15 +367,18 @@ module.exports = grammar({
       )),
     ),
 
-    // Non-parenthesised primaries: used as the start of assignment
-    // targets so that a trailing `(args)`/`[index]` group can never be
-    // re-parsed as its own clause-level message assignment.
     _plain_primary: $ => choice(
       $.string,
       $.hex_literal,
       $.bin_literal,
       $.number,
       $.identifier,
+      kw('USE'),
+      kw('EXPOSE'),
+      kw('GUARD'),
+      kw('RAISE'),
+      kw('FORWARD'),
+      kw('OPTIONS'),
     ),
 
     label: $ => prec(-1, seq(

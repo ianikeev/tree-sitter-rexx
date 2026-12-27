@@ -1131,3 +1131,85 @@ s[5, 1] ||= "="
     (expr
       (postfix_expr
         (string)))))
+
+==================
+Contextual ooRexx instruction words as symbols
+==================
+use = 1
+expose = 2
+guard = 3
+raise = 4
+forward = 5
+options = 6
+say use
+say expose
+say guard
+say raise
+say forward
+say options
+use arg amount
+expose balance
+guard on
+raise syntax 40
+forward continue
+options
+------------------
+
+(program
+  (assignment
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (expr
+      (postfix_expr
+        (number))))
+  (say_instruction
+    (expr
+      (postfix_expr)))
+  (say_instruction
+    (expr
+      (postfix_expr)))
+  (say_instruction
+    (expr
+      (postfix_expr)))
+  (say_instruction
+    (expr
+      (postfix_expr)))
+  (say_instruction
+    (expr
+      (postfix_expr)))
+  (say_instruction
+    (expr
+      (postfix_expr)))
+  (use_instruction
+    (use_arg_list
+      (use_arg_item
+        (use_arg_target
+          (identifier)))))
+  (expose_instruction
+    (identifier))
+  (guard_instruction)
+  (raise_instruction
+    (raise_specifier
+      (expr
+        (postfix_expr
+          (number)))))
+  (forward_instruction)
+  (options_instruction))

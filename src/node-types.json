@@ -351,6 +351,30 @@
         "required": true,
         "types": [
           {
+            "type": "EXPOSE",
+            "named": false
+          },
+          {
+            "type": "FORWARD",
+            "named": false
+          },
+          {
+            "type": "GUARD",
+            "named": false
+          },
+          {
+            "type": "OPTIONS",
+            "named": false
+          },
+          {
+            "type": "RAISE",
+            "named": false
+          },
+          {
+            "type": "USE",
+            "named": false
+          },
+          {
             "type": "identifier",
             "named": true
           },

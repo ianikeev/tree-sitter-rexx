@@ -525,10 +525,6 @@
             "name": "number"
           },
           {
-            "type": "SYMBOL",
-            "name": "identifier"
-          },
-          {
             "type": "PREC_DYNAMIC",
             "value": 5,
             "content": {
@@ -553,6 +549,142 @@
               "named": false,
               "value": "LOOP"
             }
+          },
+          {
+            "type": "SYMBOL",
+            "name": "identifier"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "USE"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Use"
+                },
+                {
+                  "type": "STRING",
+                  "value": "use"
+                }
+              ]
+            },
+            "named": false,
+            "value": "USE"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "EXPOSE"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Expose"
+                },
+                {
+                  "type": "STRING",
+                  "value": "expose"
+                }
+              ]
+            },
+            "named": false,
+            "value": "EXPOSE"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "GUARD"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Guard"
+                },
+                {
+                  "type": "STRING",
+                  "value": "guard"
+                }
+              ]
+            },
+            "named": false,
+            "value": "GUARD"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "RAISE"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Raise"
+                },
+                {
+                  "type": "STRING",
+                  "value": "raise"
+                }
+              ]
+            },
+            "named": false,
+            "value": "RAISE"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "FORWARD"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Forward"
+                },
+                {
+                  "type": "STRING",
+                  "value": "forward"
+                }
+              ]
+            },
+            "named": false,
+            "value": "FORWARD"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "OPTIONS"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Options"
+                },
+                {
+                  "type": "STRING",
+                  "value": "options"
+                }
+              ]
+            },
+            "named": false,
+            "value": "OPTIONS"
           }
         ]
       }
@@ -776,6 +908,138 @@
           {
             "type": "SYMBOL",
             "name": "identifier"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "USE"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Use"
+                },
+                {
+                  "type": "STRING",
+                  "value": "use"
+                }
+              ]
+            },
+            "named": false,
+            "value": "USE"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "EXPOSE"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Expose"
+                },
+                {
+                  "type": "STRING",
+                  "value": "expose"
+                }
+              ]
+            },
+            "named": false,
+            "value": "EXPOSE"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "GUARD"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Guard"
+                },
+                {
+                  "type": "STRING",
+                  "value": "guard"
+                }
+              ]
+            },
+            "named": false,
+            "value": "GUARD"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "RAISE"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Raise"
+                },
+                {
+                  "type": "STRING",
+                  "value": "raise"
+                }
+              ]
+            },
+            "named": false,
+            "value": "RAISE"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "FORWARD"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Forward"
+                },
+                {
+                  "type": "STRING",
+                  "value": "forward"
+                }
+              ]
+            },
+            "named": false,
+            "value": "FORWARD"
+          },
+          {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "OPTIONS"
+                },
+                {
+                  "type": "STRING",
+                  "value": "Options"
+                },
+                {
+                  "type": "STRING",
+                  "value": "options"
+                }
+              ]
+            },
+            "named": false,
+            "value": "OPTIONS"
           },
           {
             "type": "PREC_DYNAMIC",
@@ -1023,7 +1287,7 @@
     },
     "assignment": {
       "type": "PREC",
-      "value": 1,
+      "value": 2,
       "content": {
         "type": "SEQ",
         "members": [
@@ -1036,6 +1300,138 @@
                 {
                   "type": "SYMBOL",
                   "name": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "CHOICE",
+                    "members": [
+                      {
+                        "type": "STRING",
+                        "value": "USE"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "Use"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "use"
+                      }
+                    ]
+                  },
+                  "named": false,
+                  "value": "USE"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "CHOICE",
+                    "members": [
+                      {
+                        "type": "STRING",
+                        "value": "EXPOSE"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "Expose"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "expose"
+                      }
+                    ]
+                  },
+                  "named": false,
+                  "value": "EXPOSE"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "CHOICE",
+                    "members": [
+                      {
+                        "type": "STRING",
+                        "value": "GUARD"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "Guard"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "guard"
+                      }
+                    ]
+                  },
+                  "named": false,
+                  "value": "GUARD"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "CHOICE",
+                    "members": [
+                      {
+                        "type": "STRING",
+                        "value": "RAISE"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "Raise"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "raise"
+                      }
+                    ]
+                  },
+                  "named": false,
+                  "value": "RAISE"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "CHOICE",
+                    "members": [
+                      {
+                        "type": "STRING",
+                        "value": "FORWARD"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "Forward"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "forward"
+                      }
+                    ]
+                  },
+                  "named": false,
+                  "value": "FORWARD"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "CHOICE",
+                    "members": [
+                      {
+                        "type": "STRING",
+                        "value": "OPTIONS"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "Options"
+                      },
+                      {
+                        "type": "STRING",
+                        "value": "options"
+                      }
+                    ]
+                  },
+                  "named": false,
+                  "value": "OPTIONS"
                 },
                 {
                   "type": "SYMBOL",
@@ -1159,6 +1555,138 @@
         {
           "type": "SYMBOL",
           "name": "identifier"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "STRING",
+                "value": "USE"
+              },
+              {
+                "type": "STRING",
+                "value": "Use"
+              },
+              {
+                "type": "STRING",
+                "value": "use"
+              }
+            ]
+          },
+          "named": false,
+          "value": "USE"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "STRING",
+                "value": "EXPOSE"
+              },
+              {
+                "type": "STRING",
+                "value": "Expose"
+              },
+              {
+                "type": "STRING",
+                "value": "expose"
+              }
+            ]
+          },
+          "named": false,
+          "value": "EXPOSE"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "STRING",
+                "value": "GUARD"
+              },
+              {
+                "type": "STRING",
+                "value": "Guard"
+              },
+              {
+                "type": "STRING",
+                "value": "guard"
+              }
+            ]
+          },
+          "named": false,
+          "value": "GUARD"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "STRING",
+                "value": "RAISE"
+              },
+              {
+                "type": "STRING",
+                "value": "Raise"
+              },
+              {
+                "type": "STRING",
+                "value": "raise"
+              }
+            ]
+          },
+          "named": false,
+          "value": "RAISE"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "STRING",
+                "value": "FORWARD"
+              },
+              {
+                "type": "STRING",
+                "value": "Forward"
+              },
+              {
+                "type": "STRING",
+                "value": "forward"
+              }
+            ]
+          },
+          "named": false,
+          "value": "FORWARD"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "STRING",
+                "value": "OPTIONS"
+              },
+              {
+                "type": "STRING",
+                "value": "Options"
+              },
+              {
+                "type": "STRING",
+                "value": "options"
+              }
+            ]
+          },
+          "named": false,
+          "value": "OPTIONS"
         }
       ]
     },
@@ -8896,6 +9424,10 @@
     ],
     [
       "_do_spec"
+    ],
+    [
+      "assignment",
+      "loop_control"
     ]
   ],
   "precedences": [],
