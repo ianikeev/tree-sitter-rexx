@@ -92,6 +92,17 @@ function kw(word, lexPrec) {
     : alias(variants, upper);
 }
 
+function contextualKw($, word) {
+  const upper = word.toUpperCase();
+  const lower = word.toLowerCase();
+  const cap = lower.replace(/([a-z])/, (m) => m.toUpperCase());
+
+  return alias(
+    choice(...new Set([upper, cap, lower])),
+    $.identifier,
+  );
+}
+
 module.exports = grammar({
   name: 'rexx',
 
@@ -255,12 +266,12 @@ module.exports = grammar({
       $.number,
       prec.dynamic(5, kw('LOOP')),
       $.identifier,
-      kw('USE'),
-      kw('EXPOSE'),
-      kw('GUARD'),
-      kw('RAISE'),
-      kw('FORWARD'),
-      kw('OPTIONS'),
+      contextualKw($, 'USE'),
+      contextualKw($, 'EXPOSE'),
+      contextualKw($, 'GUARD'),
+      contextualKw($, 'RAISE'),
+      contextualKw($, 'FORWARD'),
+      contextualKw($, 'OPTIONS'),
     )),
 
     _additive: $ => prec.left(4, seq(
@@ -298,12 +309,12 @@ module.exports = grammar({
       $.bin_literal,
       $.number,
       $.identifier,
-      kw('USE'),
-      kw('EXPOSE'),
-      kw('GUARD'),
-      kw('RAISE'),
-      kw('FORWARD'),
-      kw('OPTIONS'),
+      contextualKw($, 'USE'),
+      contextualKw($, 'EXPOSE'),
+      contextualKw($, 'GUARD'),
+      contextualKw($, 'RAISE'),
+      contextualKw($, 'FORWARD'),
+      contextualKw($, 'OPTIONS'),
       // `loop` doubles as the ooRexx LOOP-block introducer; inside an
       // expression it must stay an ordinary variable term
       // (`avar.=1.0''loop`).  The dynamic precedence makes the term
@@ -344,12 +355,12 @@ module.exports = grammar({
     assignment: $ => prec(2, seq(
       field('name', choice(
         $.identifier,
-        kw('USE'),
-        kw('EXPOSE'),
-        kw('GUARD'),
-        kw('RAISE'),
-        kw('FORWARD'),
-        kw('OPTIONS'),
+        contextualKw($, 'USE'),
+        contextualKw($, 'EXPOSE'),
+        contextualKw($, 'GUARD'),
+        contextualKw($, 'RAISE'),
+        contextualKw($, 'FORWARD'),
+        contextualKw($, 'OPTIONS'),
         $.message_assignment,
       )),
       field('op', choice(
@@ -373,12 +384,12 @@ module.exports = grammar({
       $.bin_literal,
       $.number,
       $.identifier,
-      kw('USE'),
-      kw('EXPOSE'),
-      kw('GUARD'),
-      kw('RAISE'),
-      kw('FORWARD'),
-      kw('OPTIONS'),
+      contextualKw($, 'USE'),
+      contextualKw($, 'EXPOSE'),
+      contextualKw($, 'GUARD'),
+      contextualKw($, 'RAISE'),
+      contextualKw($, 'FORWARD'),
+      contextualKw($, 'OPTIONS'),
     ),
 
     label: $ => prec(-1, seq(

@@ -573,8 +573,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "USE"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -595,8 +595,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "EXPOSE"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -617,8 +617,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "GUARD"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -639,8 +639,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "RAISE"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -661,8 +661,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "FORWARD"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -683,8 +683,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "OPTIONS"
+            "named": true,
+            "value": "identifier"
           }
         ]
       }
@@ -928,8 +928,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "USE"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -950,8 +950,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "EXPOSE"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -972,8 +972,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "GUARD"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -994,8 +994,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "RAISE"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -1016,8 +1016,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "FORWARD"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "ALIAS",
@@ -1038,8 +1038,8 @@
                 }
               ]
             },
-            "named": false,
-            "value": "OPTIONS"
+            "named": true,
+            "value": "identifier"
           },
           {
             "type": "PREC_DYNAMIC",
@@ -1320,8 +1320,8 @@
                       }
                     ]
                   },
-                  "named": false,
-                  "value": "USE"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
@@ -1342,8 +1342,8 @@
                       }
                     ]
                   },
-                  "named": false,
-                  "value": "EXPOSE"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
@@ -1364,8 +1364,8 @@
                       }
                     ]
                   },
-                  "named": false,
-                  "value": "GUARD"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
@@ -1386,8 +1386,8 @@
                       }
                     ]
                   },
-                  "named": false,
-                  "value": "RAISE"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
@@ -1408,8 +1408,8 @@
                       }
                     ]
                   },
-                  "named": false,
-                  "value": "FORWARD"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
@@ -1430,8 +1430,8 @@
                       }
                     ]
                   },
-                  "named": false,
-                  "value": "OPTIONS"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "SYMBOL",
@@ -1575,8 +1575,8 @@
               }
             ]
           },
-          "named": false,
-          "value": "USE"
+          "named": true,
+          "value": "identifier"
         },
         {
           "type": "ALIAS",
@@ -1597,8 +1597,8 @@
               }
             ]
           },
-          "named": false,
-          "value": "EXPOSE"
+          "named": true,
+          "value": "identifier"
         },
         {
           "type": "ALIAS",
@@ -1619,8 +1619,8 @@
               }
             ]
           },
-          "named": false,
-          "value": "GUARD"
+          "named": true,
+          "value": "identifier"
         },
         {
           "type": "ALIAS",
@@ -1641,8 +1641,8 @@
               }
             ]
           },
-          "named": false,
-          "value": "RAISE"
+          "named": true,
+          "value": "identifier"
         },
         {
           "type": "ALIAS",
@@ -1663,8 +1663,8 @@
               }
             ]
           },
-          "named": false,
-          "value": "FORWARD"
+          "named": true,
+          "value": "identifier"
         },
         {
           "type": "ALIAS",
@@ -1685,8 +1685,8 @@
               }
             ]
           },
-          "named": false,
-          "value": "OPTIONS"
+          "named": true,
+          "value": "identifier"
         }
       ]
     },

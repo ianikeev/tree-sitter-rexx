@@ -1157,47 +1157,59 @@ options
 
 (program
   (assignment
+    (identifier)
     (expr
       (postfix_expr
         (number))))
   (assignment
+    (identifier)
     (expr
       (postfix_expr
         (number))))
   (assignment
+    (identifier)
     (expr
       (postfix_expr
         (number))))
   (assignment
+    (identifier)
     (expr
       (postfix_expr
         (number))))
   (assignment
+    (identifier)
     (expr
       (postfix_expr
         (number))))
   (assignment
+    (identifier)
     (expr
       (postfix_expr
         (number))))
   (say_instruction
     (expr
-      (postfix_expr)))
+      (postfix_expr
+        (identifier))))
   (say_instruction
     (expr
-      (postfix_expr)))
+      (postfix_expr
+        (identifier))))
   (say_instruction
     (expr
-      (postfix_expr)))
+      (postfix_expr
+        (identifier))))
   (say_instruction
     (expr
-      (postfix_expr)))
+      (postfix_expr
+        (identifier))))
   (say_instruction
     (expr
-      (postfix_expr)))
+      (postfix_expr
+        (identifier))))
   (say_instruction
     (expr
-      (postfix_expr)))
+      (postfix_expr
+        (identifier))))
   (use_instruction
     (use_arg_list
       (use_arg_item
