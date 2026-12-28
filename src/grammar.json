@@ -99,6 +99,1315 @@
         }
       }
     },
+    "_kw_abstract": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Bb][Ss][Tt][Rr][Aa][Cc][Tt]"
+        }
+      }
+    },
+    "_kw_additional": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Dd][Dd][Ii][Tt][Ii][Oo][Nn][Aa][Ll]"
+        }
+      }
+    },
+    "_kw_address": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Dd][Dd][Rr][Ee][Ss][Ss]"
+        }
+      }
+    },
+    "_kw_all": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Ll][Ll]"
+        }
+      }
+    },
+    "_kw_any": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Nn][Yy]"
+        }
+      }
+    },
+    "_kw_append": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Pp][Pp][Ee][Nn][Dd]"
+        }
+      }
+    },
+    "_kw_arg": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Rr][Gg]"
+        }
+      }
+    },
+    "_kw_arguments": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Rr][Gg][Uu][Mm][Ee][Nn][Tt][Ss]"
+        }
+      }
+    },
+    "_kw_array": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Rr][Rr][Aa][Yy]"
+        }
+      }
+    },
+    "_kw_attribute": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Aa][Tt][Tt][Rr][Ii][Bb][Uu][Tt][Ee]"
+        }
+      }
+    },
+    "_kw_by": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Bb][Yy]"
+        }
+      }
+    },
+    "_kw_call": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Cc][Aa][Ll][Ll]"
+        }
+      }
+    },
+    "_kw_caseless": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Cc][Aa][Ss][Ee][Ll][Ee][Ss][Ss]"
+        }
+      }
+    },
+    "_kw_class": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Cc][Ll][Aa][Ss][Ss]"
+        }
+      }
+    },
+    "_kw_condition": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Cc][Oo][Nn][Dd][Ii][Tt][Ii][Oo][Nn]"
+        }
+      }
+    },
+    "_kw_constant": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Cc][Oo][Nn][Ss][Tt][Aa][Nn][Tt]"
+        }
+      }
+    },
+    "_kw_continue": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Cc][Oo][Nn][Tt][Ii][Nn][Uu][Ee]"
+        }
+      }
+    },
+    "_kw_counter": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Cc][Oo][Uu][Nn][Tt][Ee][Rr]"
+        }
+      }
+    },
+    "_kw_delegate": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Dd][Ee][Ll][Ee][Gg][Aa][Tt][Ee]"
+        }
+      }
+    },
+    "_kw_description": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Dd][Ee][Ss][Cc][Rr][Ii][Pp][Tt][Ii][Oo][Nn]"
+        }
+      }
+    },
+    "_kw_digits": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Dd][Ii][Gg][Ii][Tt][Ss]"
+        }
+      }
+    },
+    "_kw_do": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Dd][Oo]"
+        }
+      }
+    },
+    "_kw_drop": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Dd][Rr][Oo][Pp]"
+        }
+      }
+    },
+    "_kw_else": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ee][Ll][Ss][Ee]"
+        }
+      }
+    },
+    "_kw_end": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ee][Nn][Dd]"
+        }
+      }
+    },
+    "_kw_engineering": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ee][Nn][Gg][Ii][Nn][Ee][Ee][Rr][Ii][Nn][Gg]"
+        }
+      }
+    },
+    "_kw_error": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ee][Rr][Rr][Oo][Rr]"
+        }
+      }
+    },
+    "_kw_exit": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ee][Xx][Ii][Tt]"
+        }
+      }
+    },
+    "_kw_expose": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ee][Xx][Pp][Oo][Ss][Ee]"
+        }
+      }
+    },
+    "_kw_external": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ee][Xx][Tt][Ee][Rr][Nn][Aa][Ll]"
+        }
+      }
+    },
+    "_kw_failure": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ff][Aa][Ii][Ll][Uu][Rr][Ee]"
+        }
+      }
+    },
+    "_kw_for": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ff][Oo][Rr]"
+        }
+      }
+    },
+    "_kw_forever": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ff][Oo][Rr][Ee][Vv][Ee][Rr]"
+        }
+      }
+    },
+    "_kw_form": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ff][Oo][Rr][Mm]"
+        }
+      }
+    },
+    "_kw_forward": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ff][Oo][Rr][Ww][Aa][Rr][Dd]"
+        }
+      }
+    },
+    "_kw_fuzz": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ff][Uu][Zz][Zz]"
+        }
+      }
+    },
+    "_kw_get": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Gg][Ee][Tt]"
+        }
+      }
+    },
+    "_kw_guard": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Gg][Uu][Aa][Rr][Dd]"
+        }
+      }
+    },
+    "_kw_guarded": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Gg][Uu][Aa][Rr][Dd][Ee][Dd]"
+        }
+      }
+    },
+    "_kw_halt": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Hh][Aa][Ll][Tt]"
+        }
+      }
+    },
+    "_kw_if": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ii][Ff]"
+        }
+      }
+    },
+    "_kw_index": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ii][Nn][Dd][Ee][Xx]"
+        }
+      }
+    },
+    "_kw_inherit": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ii][Nn][Hh][Ee][Rr][Ii][Tt]"
+        }
+      }
+    },
+    "_kw_input": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ii][Nn][Pp][Uu][Tt]"
+        }
+      }
+    },
+    "_kw_interpret": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ii][Nn][Tt][Ee][Rr][Pp][Rr][Ee][Tt]"
+        }
+      }
+    },
+    "_kw_item": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ii][Tt][Ee][Mm]"
+        }
+      }
+    },
+    "_kw_iterate": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ii][Tt][Ee][Rr][Aa][Tt][Ee]"
+        }
+      }
+    },
+    "_kw_label": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ll][Aa][Bb][Ee][Ll]"
+        }
+      }
+    },
+    "_kw_leave": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ll][Ee][Aa][Vv][Ee]"
+        }
+      }
+    },
+    "_kw_library": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ll][Ii][Bb][Rr][Aa][Rr][Yy]"
+        }
+      }
+    },
+    "_kw_linein": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ll][Ii][Nn][Ee][Ii][Nn]"
+        }
+      }
+    },
+    "_kw_local": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ll][Oo][Cc][Aa][Ll]"
+        }
+      }
+    },
+    "_kw_loop": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ll][Oo][Oo][Pp]"
+        }
+      }
+    },
+    "_kw_lostdigits": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ll][Oo][Ss][Tt][Dd][Ii][Gg][Ii][Tt][Ss]"
+        }
+      }
+    },
+    "_kw_lower": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ll][Oo][Ww][Ee][Rr]"
+        }
+      }
+    },
+    "_kw_message": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Mm][Ee][Ss][Ss][Aa][Gg][Ee]"
+        }
+      }
+    },
+    "_kw_metaclass": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Mm][Ee][Tt][Aa][Cc][Ll][Aa][Ss][Ss]"
+        }
+      }
+    },
+    "_kw_method": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Mm][Ee][Tt][Hh][Oo][Dd]"
+        }
+      }
+    },
+    "_kw_mixinclass": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Mm][Ii][Xx][Ii][Nn][Cc][Ll][Aa][Ss][Ss]"
+        }
+      }
+    },
+    "_kw_name": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Aa][Mm][Ee]"
+        }
+      }
+    },
+    "_kw_namespace": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Aa][Mm][Ee][Ss][Pp][Aa][Cc][Ee]"
+        }
+      }
+    },
+    "_kw_nomethod": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Oo][Mm][Ee][Tt][Hh][Oo][Dd]"
+        }
+      }
+    },
+    "_kw_nop": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Oo][Pp]"
+        }
+      }
+    },
+    "_kw_noprolog": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Oo][Pp][Rr][Oo][Ll][Oo][Gg]"
+        }
+      }
+    },
+    "_kw_normal": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Oo][Rr][Mm][Aa][Ll]"
+        }
+      }
+    },
+    "_kw_nosource": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Oo][Ss][Oo][Uu][Rr][Cc][Ee]"
+        }
+      }
+    },
+    "_kw_nostring": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Oo][Ss][Tt][Rr][Ii][Nn][Gg]"
+        }
+      }
+    },
+    "_kw_notready": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Oo][Tt][Rr][Ee][Aa][Dd][Yy]"
+        }
+      }
+    },
+    "_kw_novalue": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Oo][Vv][Aa][Ll][Uu][Ee]"
+        }
+      }
+    },
+    "_kw_numeric": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Nn][Uu][Mm][Ee][Rr][Ii][Cc]"
+        }
+      }
+    },
+    "_kw_off": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Oo][Ff][Ff]"
+        }
+      }
+    },
+    "_kw_on": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Oo][Nn]"
+        }
+      }
+    },
+    "_kw_options": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Oo][Pp][Tt][Ii][Oo][Nn][Ss]"
+        }
+      }
+    },
+    "_kw_otherwise": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Oo][Tt][Hh][Ee][Rr][Ww][Ii][Ss][Ee]"
+        }
+      }
+    },
+    "_kw_output": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Oo][Uu][Tt][Pp][Uu][Tt]"
+        }
+      }
+    },
+    "_kw_over": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Oo][Vv][Ee][Rr]"
+        }
+      }
+    },
+    "_kw_package": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Aa][Cc][Kk][Aa][Gg][Ee]"
+        }
+      }
+    },
+    "_kw_parse": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Aa][Rr][Ss][Ee]"
+        }
+      }
+    },
+    "_kw_private": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Rr][Ii][Vv][Aa][Tt][Ee]"
+        }
+      }
+    },
+    "_kw_procedure": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Rr][Oo][Cc][Ee][Dd][Uu][Rr][Ee]"
+        }
+      }
+    },
+    "_kw_prolog": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Rr][Oo][Ll][Oo][Gg]"
+        }
+      }
+    },
+    "_kw_propagate": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Rr][Oo][Pp][Aa][Gg][Aa][Tt][Ee]"
+        }
+      }
+    },
+    "_kw_protected": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Rr][Oo][Tt][Ee][Cc][Tt][Ee][Dd]"
+        }
+      }
+    },
+    "_kw_public": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Uu][Bb][Ll][Ii][Cc]"
+        }
+      }
+    },
+    "_kw_pull": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Uu][Ll][Ll]"
+        }
+      }
+    },
+    "_kw_push": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Pp][Uu][Ss][Hh]"
+        }
+      }
+    },
+    "_kw_queue": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Qq][Uu][Ee][Uu][Ee]"
+        }
+      }
+    },
+    "_kw_raise": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Rr][Aa][Ii][Ss][Ee]"
+        }
+      }
+    },
+    "_kw_replace": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Rr][Ee][Pp][Ll][Aa][Cc][Ee]"
+        }
+      }
+    },
+    "_kw_reply": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Rr][Ee][Pp][Ll][Yy]"
+        }
+      }
+    },
+    "_kw_return": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Rr][Ee][Tt][Uu][Rr][Nn]"
+        }
+      }
+    },
+    "_kw_routine": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Rr][Oo][Uu][Tt][Ii][Nn][Ee]"
+        }
+      }
+    },
+    "_kw_say": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[sS][aA][yY]"
+        }
+      }
+    },
+    "_kw_scientific": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Cc][Ii][Ee][Nn][Tt][Ii][Ff][Ii][Cc]"
+        }
+      }
+    },
+    "_kw_select": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Ee][Ll][Ee][Cc][Tt]"
+        }
+      }
+    },
+    "_kw_set": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Ee][Tt]"
+        }
+      }
+    },
+    "_kw_signal": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Ii][Gg][Nn][Aa][Ll]"
+        }
+      }
+    },
+    "_kw_source": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Oo][Uu][Rr][Cc][Ee]"
+        }
+      }
+    },
+    "_kw_stem": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Tt][Ee][Mm]"
+        }
+      }
+    },
+    "_kw_stream": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Tt][Rr][Ee][Aa][Mm]"
+        }
+      }
+    },
+    "_kw_strict": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Tt][Rr][Ii][Cc][Tt]"
+        }
+      }
+    },
+    "_kw_subclass": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Uu][Bb][Cc][Ll][Aa][Ss][Ss]"
+        }
+      }
+    },
+    "_kw_syntax": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ss][Yy][Nn][Tt][Aa][Xx]"
+        }
+      }
+    },
+    "_kw_then": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Tt][Hh][Ee][Nn]"
+        }
+      }
+    },
+    "_kw_to": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Tt][Oo]"
+        }
+      }
+    },
+    "_kw_trace": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Tt][Rr][Aa][Cc][Ee]"
+        }
+      }
+    },
+    "_kw_unguarded": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Uu][Nn][Gg][Uu][Aa][Rr][Dd][Ee][Dd]"
+        }
+      }
+    },
+    "_kw_unprotected": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Uu][Nn][Pp][Rr][Oo][Tt][Ee][Cc][Tt][Ee][Dd]"
+        }
+      }
+    },
+    "_kw_until": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Uu][Nn][Tt][Ii][Ll]"
+        }
+      }
+    },
+    "_kw_upper": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Uu][Pp][Pp][Ee][Rr]"
+        }
+      }
+    },
+    "_kw_use": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Uu][Ss][Ee]"
+        }
+      }
+    },
+    "_kw_user": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Uu][Ss][Ee][Rr]"
+        }
+      }
+    },
+    "_kw_using": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Uu][Ss][Ii][Nn][Gg]"
+        }
+      }
+    },
+    "_kw_value": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 2,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Vv][Aa][Ll][Uu][Ee]"
+        }
+      }
+    },
+    "_kw_var": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Vv][Aa][Rr]"
+        }
+      }
+    },
+    "_kw_version": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Vv][Ee][Rr][Ss][Ii][Oo][Nn]"
+        }
+      }
+    },
+    "_kw_when": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ww][Hh][Ee][Nn]"
+        }
+      }
+    },
+    "_kw_while": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ww][Hh][Ii][Ll][Ee]"
+        }
+      }
+    },
+    "_kw_with": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 1,
+        "content": {
+          "type": "PATTERN",
+          "value": "[Ww][Ii][Tt][Hh]"
+        }
+      }
+    },
     "expr": {
       "type": "SYMBOL",
       "name": "_compare"
@@ -530,18 +1839,11 @@
             "content": {
               "type": "ALIAS",
               "content": {
-                "type": "TOKEN",
-                "content": {
-                  "type": "PREC",
-                  "value": 1,
-                  "content": {
-                    "type": "PATTERN",
-                    "value": "[Ll][Oo][Oo][Pp]"
-                  }
-                }
+                "type": "SYMBOL",
+                "name": "_kw_loop"
               },
-              "named": false,
-              "value": "LOOP"
+              "named": true,
+              "value": "identifier"
             }
           },
           {
@@ -551,8 +1853,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Uu][Ss][Ee]"
+              "type": "SYMBOL",
+              "name": "_kw_use"
             },
             "named": true,
             "value": "identifier"
@@ -560,8 +1862,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Ee][Xx][Pp][Oo][Ss][Ee]"
+              "type": "SYMBOL",
+              "name": "_kw_expose"
             },
             "named": true,
             "value": "identifier"
@@ -569,8 +1871,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Gg][Uu][Aa][Rr][Dd]"
+              "type": "SYMBOL",
+              "name": "_kw_guard"
             },
             "named": true,
             "value": "identifier"
@@ -578,8 +1880,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Rr][Aa][Ii][Ss][Ee]"
+              "type": "SYMBOL",
+              "name": "_kw_raise"
             },
             "named": true,
             "value": "identifier"
@@ -587,8 +1889,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Ff][Oo][Rr][Ww][Aa][Rr][Dd]"
+              "type": "SYMBOL",
+              "name": "_kw_forward"
             },
             "named": true,
             "value": "identifier"
@@ -596,8 +1898,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Oo][Pp][Tt][Ii][Oo][Nn][Ss]"
+              "type": "SYMBOL",
+              "name": "_kw_options"
             },
             "named": true,
             "value": "identifier"
@@ -828,8 +2130,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Uu][Ss][Ee]"
+              "type": "SYMBOL",
+              "name": "_kw_use"
             },
             "named": true,
             "value": "identifier"
@@ -837,8 +2139,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Ee][Xx][Pp][Oo][Ss][Ee]"
+              "type": "SYMBOL",
+              "name": "_kw_expose"
             },
             "named": true,
             "value": "identifier"
@@ -846,8 +2148,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Gg][Uu][Aa][Rr][Dd]"
+              "type": "SYMBOL",
+              "name": "_kw_guard"
             },
             "named": true,
             "value": "identifier"
@@ -855,8 +2157,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Rr][Aa][Ii][Ss][Ee]"
+              "type": "SYMBOL",
+              "name": "_kw_raise"
             },
             "named": true,
             "value": "identifier"
@@ -864,8 +2166,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Ff][Oo][Rr][Ww][Aa][Rr][Dd]"
+              "type": "SYMBOL",
+              "name": "_kw_forward"
             },
             "named": true,
             "value": "identifier"
@@ -873,8 +2175,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "PATTERN",
-              "value": "[Oo][Pp][Tt][Ii][Oo][Nn][Ss]"
+              "type": "SYMBOL",
+              "name": "_kw_options"
             },
             "named": true,
             "value": "identifier"
@@ -885,18 +2187,11 @@
             "content": {
               "type": "ALIAS",
               "content": {
-                "type": "TOKEN",
-                "content": {
-                  "type": "PREC",
-                  "value": 1,
-                  "content": {
-                    "type": "PATTERN",
-                    "value": "[Ll][Oo][Oo][Pp]"
-                  }
-                }
+                "type": "SYMBOL",
+                "name": "_kw_loop"
               },
-              "named": false,
-              "value": "LOOP"
+              "named": true,
+              "value": "identifier"
             }
           },
           {
@@ -1136,8 +2431,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "PATTERN",
-                    "value": "[Uu][Ss][Ee]"
+                    "type": "SYMBOL",
+                    "name": "_kw_address"
                   },
                   "named": true,
                   "value": "identifier"
@@ -1145,8 +2440,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "PATTERN",
-                    "value": "[Ee][Xx][Pp][Oo][Ss][Ee]"
+                    "type": "SYMBOL",
+                    "name": "_kw_arg"
                   },
                   "named": true,
                   "value": "identifier"
@@ -1154,8 +2449,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "PATTERN",
-                    "value": "[Gg][Uu][Aa][Rr][Dd]"
+                    "type": "SYMBOL",
+                    "name": "_kw_call"
                   },
                   "named": true,
                   "value": "identifier"
@@ -1163,8 +2458,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "PATTERN",
-                    "value": "[Rr][Aa][Ii][Ss][Ee]"
+                    "type": "SYMBOL",
+                    "name": "_kw_do"
                   },
                   "named": true,
                   "value": "identifier"
@@ -1172,8 +2467,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "PATTERN",
-                    "value": "[Ff][Oo][Rr][Ww][Aa][Rr][Dd]"
+                    "type": "SYMBOL",
+                    "name": "_kw_drop"
                   },
                   "named": true,
                   "value": "identifier"
@@ -1181,8 +2476,179 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "PATTERN",
-                    "value": "[Oo][Pp][Tt][Ii][Oo][Nn][Ss]"
+                    "type": "SYMBOL",
+                    "name": "_kw_exit"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_expose"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_forward"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_guard"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_if"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_interpret"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_iterate"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_leave"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_loop"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_nop"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_numeric"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_options"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_parse"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_procedure"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_pull"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_push"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_queue"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_raise"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_reply"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_return"
                   },
                   "named": true,
                   "value": "identifier"
@@ -1199,210 +2665,47 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ee][Xx][Ii][Tt]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_select"
                   },
-                  "named": false,
-                  "value": "EXIT"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Rr][Ee][Tt][Uu][Rr][Nn]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_signal"
                   },
-                  "named": false,
-                  "value": "RETURN"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Uu][Ss][Hh]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_trace"
                   },
-                  "named": false,
-                  "value": "PUSH"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Qq][Uu][Ee][Uu][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_upper"
                   },
-                  "named": false,
-                  "value": "QUEUE"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Dd][Rr][Oo][Pp]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_use"
                   },
-                  "named": false,
-                  "value": "DROP"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Tt][Rr][Aa][Cc][Ee]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "TRACE"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ll][Ee][Aa][Vv][Ee]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "LEAVE"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ii][Tt][Ee][Rr][Aa][Tt][Ee]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "ITERATE"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Nn][Oo][Pp]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "NOP"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ii][Nn][Tt][Ee][Rr][Pp][Rr][Ee][Tt]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "INTERPRET"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Nn][Uu][Mm][Ee][Rr][Ii][Cc]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "NUMERIC"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Aa][Dd][Dd][Rr][Ee][Ss][Ss]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "ADDRESS"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ss][Ee][Ll][Ee][Cc][Tt]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "SELECT"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "SYMBOL",
@@ -1530,8 +2833,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "PATTERN",
-            "value": "[Uu][Ss][Ee]"
+            "type": "SYMBOL",
+            "name": "_kw_use"
           },
           "named": true,
           "value": "identifier"
@@ -1539,8 +2842,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "PATTERN",
-            "value": "[Ee][Xx][Pp][Oo][Ss][Ee]"
+            "type": "SYMBOL",
+            "name": "_kw_expose"
           },
           "named": true,
           "value": "identifier"
@@ -1548,8 +2851,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "PATTERN",
-            "value": "[Gg][Uu][Aa][Rr][Dd]"
+            "type": "SYMBOL",
+            "name": "_kw_guard"
           },
           "named": true,
           "value": "identifier"
@@ -1557,8 +2860,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "PATTERN",
-            "value": "[Rr][Aa][Ii][Ss][Ee]"
+            "type": "SYMBOL",
+            "name": "_kw_raise"
           },
           "named": true,
           "value": "identifier"
@@ -1566,8 +2869,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "PATTERN",
-            "value": "[Ff][Oo][Rr][Ww][Aa][Rr][Dd]"
+            "type": "SYMBOL",
+            "name": "_kw_forward"
           },
           "named": true,
           "value": "identifier"
@@ -1575,8 +2878,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "PATTERN",
-            "value": "[Oo][Pp][Tt][Ii][Oo][Nn][Ss]"
+            "type": "SYMBOL",
+            "name": "_kw_options"
           },
           "named": true,
           "value": "identifier"
@@ -1603,6 +2906,231 @@
                   "type": "ALIAS",
                   "content": {
                     "type": "SYMBOL",
+                    "name": "_kw_address"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_arg"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_call"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_do"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_drop"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_exit"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_expose"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_forward"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_guard"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_if"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_interpret"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_iterate"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_leave"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_loop"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_nop"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_numeric"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_options"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_parse"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_procedure"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_pull"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_push"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_queue"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_raise"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_reply"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_return"
+                  },
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
                     "name": "_kw_say"
                   },
                   "named": true,
@@ -1611,114 +3139,47 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ee][Xx][Ii][Tt]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_select"
                   },
-                  "named": false,
-                  "value": "EXIT"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Dd][Rr][Oo][Pp]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_signal"
                   },
-                  "named": false,
-                  "value": "DROP"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Tt][Rr][Aa][Cc][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_trace"
                   },
-                  "named": false,
-                  "value": "TRACE"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ss][Ee][Ll][Ee][Cc][Tt]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_upper"
                   },
-                  "named": false,
-                  "value": "SELECT"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Nn][Uu][Mm][Ee][Rr][Ii][Cc]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_use"
                   },
-                  "named": false,
-                  "value": "NUMERIC"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Aa][Dd][Dd][Rr][Ee][Ss][Ss]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "ADDRESS"
-                },
-                {
-                  "type": "ALIAS",
-                  "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Nn][Oo][Pp]"
-                      }
-                    }
-                  },
-                  "named": false,
-                  "value": "NOP"
+                  "named": true,
+                  "value": "identifier"
                 }
               ]
             }
@@ -1905,6 +3366,10 @@
         },
         {
           "type": "SYMBOL",
+          "name": "arg_instruction"
+        },
+        {
+          "type": "SYMBOL",
           "name": "call_instruction"
         },
         {
@@ -2017,17 +3482,6 @@
         }
       ]
     },
-    "_kw_say": {
-      "type": "TOKEN",
-      "content": {
-        "type": "PREC",
-        "value": 1,
-        "content": {
-          "type": "PATTERN",
-          "value": "[sS][aA][yY]"
-        }
-      }
-    },
     "say_instruction": {
       "type": "PREC_RIGHT",
       "value": 0,
@@ -2067,15 +3521,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ee][Xx][Ii][Tt]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_exit"
             },
             "named": false,
             "value": "EXIT"
@@ -2104,15 +3551,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Rr][Ee][Tt][Uu][Rr][Nn]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_return"
             },
             "named": false,
             "value": "RETURN"
@@ -2141,15 +3581,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Pp][Uu][Ss][Hh]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_push"
             },
             "named": false,
             "value": "PUSH"
@@ -2178,15 +3611,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Qq][Uu][Ee][Uu][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_queue"
             },
             "named": false,
             "value": "QUEUE"
@@ -2212,15 +3638,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ii][Nn][Tt][Ee][Rr][Pp][Rr][Ee][Tt]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_interpret"
           },
           "named": false,
           "value": "INTERPRET"
@@ -2234,15 +3653,8 @@
     "nop_instruction": {
       "type": "ALIAS",
       "content": {
-        "type": "TOKEN",
-        "content": {
-          "type": "PREC",
-          "value": 1,
-          "content": {
-            "type": "PATTERN",
-            "value": "[Nn][Oo][Pp]"
-          }
-        }
+        "type": "SYMBOL",
+        "name": "_kw_nop"
       },
       "named": false,
       "value": "NOP"
@@ -2256,15 +3668,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ii][Tt][Ee][Rr][Aa][Tt][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_iterate"
             },
             "named": false,
             "value": "ITERATE"
@@ -2293,15 +3698,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ll][Ee][Aa][Vv][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_leave"
             },
             "named": false,
             "value": "LEAVE"
@@ -2331,15 +3729,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ll][Oo][Oo][Pp]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_loop"
           },
           "named": false,
           "value": "LOOP"
@@ -2347,15 +3738,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Cc][Oo][Uu][Nn][Tt][Ee][Rr]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_counter"
           },
           "named": false,
           "value": "COUNTER"
@@ -2363,15 +3747,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ll][Aa][Bb][Ee][Ll]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_label"
           },
           "named": false,
           "value": "LABEL"
@@ -2379,15 +3756,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Oo][Vv][Ee][Rr]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_over"
           },
           "named": false,
           "value": "OVER"
@@ -2395,15 +3765,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ww][Ii][Tt][Hh]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_with"
           },
           "named": false,
           "value": "WITH"
@@ -2411,15 +3774,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ii][Nn][Dd][Ee][Xx]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_index"
           },
           "named": false,
           "value": "INDEX"
@@ -2427,15 +3783,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ii][Tt][Ee][Mm]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_item"
           },
           "named": false,
           "value": "ITEM"
@@ -2451,15 +3800,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Dd][Rr][Oo][Pp]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_drop"
             },
             "named": false,
             "value": "DROP"
@@ -2508,15 +3850,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Uu][Pp][Pp][Ee][Rr]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_upper"
             },
             "named": false,
             "value": "UPPER"
@@ -2540,15 +3875,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Pp][Rr][Oo][Cc][Ee][Dd][Uu][Rr][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_procedure"
             },
             "named": false,
             "value": "PROCEDURE"
@@ -2562,15 +3890,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ee][Xx][Pp][Oo][Ss][Ee]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_expose"
                     },
                     "named": false,
                     "value": "EXPOSE"
@@ -2623,15 +3944,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Nn][Uu][Mm][Ee][Rr][Ii][Cc]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_numeric"
             },
             "named": false,
             "value": "NUMERIC"
@@ -2648,15 +3962,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Dd][Ii][Gg][Ii][Tt][Ss]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_digits"
                         },
                         "named": false,
                         "value": "DIGITS"
@@ -2673,15 +3980,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Ff][Uu][Zz][Zz]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_fuzz"
                         },
                         "named": false,
                         "value": "FUZZ"
@@ -2698,15 +3998,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Ff][Oo][Rr][Mm]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_form"
                         },
                         "named": false,
                         "value": "FORM"
@@ -2717,15 +4010,8 @@
                           {
                             "type": "ALIAS",
                             "content": {
-                              "type": "TOKEN",
-                              "content": {
-                                "type": "PREC",
-                                "value": 1,
-                                "content": {
-                                  "type": "PATTERN",
-                                  "value": "[Ss][Cc][Ii][Ee][Nn][Tt][Ii][Ff][Ii][Cc]"
-                                }
-                              }
+                              "type": "SYMBOL",
+                              "name": "_kw_scientific"
                             },
                             "named": false,
                             "value": "SCIENTIFIC"
@@ -2733,15 +4019,8 @@
                           {
                             "type": "ALIAS",
                             "content": {
-                              "type": "TOKEN",
-                              "content": {
-                                "type": "PREC",
-                                "value": 1,
-                                "content": {
-                                  "type": "PATTERN",
-                                  "value": "[Ee][Nn][Gg][Ii][Nn][Ee][Ee][Rr][Ii][Nn][Gg]"
-                                }
-                              }
+                              "type": "SYMBOL",
+                              "name": "_kw_engineering"
                             },
                             "named": false,
                             "value": "ENGINEERING"
@@ -2752,15 +4031,8 @@
                               {
                                 "type": "ALIAS",
                                 "content": {
-                                  "type": "TOKEN",
-                                  "content": {
-                                    "type": "PREC",
-                                    "value": 1,
-                                    "content": {
-                                      "type": "PATTERN",
-                                      "value": "[Vv][Aa][Ll][Uu][Ee]"
-                                    }
-                                  }
+                                  "type": "SYMBOL",
+                                  "name": "_kw_value"
                                 },
                                 "named": false,
                                 "value": "VALUE"
@@ -2794,15 +4066,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Oo][Pp][Tt][Ii][Oo][Nn][Ss]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_options"
             },
             "named": false,
             "value": "OPTIONS"
@@ -2831,15 +4096,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Aa][Dd][Dd][Rr][Ee][Ss][Ss]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_address"
             },
             "named": false,
             "value": "ADDRESS"
@@ -2856,15 +4114,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Vv][Aa][Ll][Uu][Ee]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_value"
                         },
                         "named": false,
                         "value": "VALUE"
@@ -2923,15 +4174,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ww][Ii][Tt][Hh]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_with"
             },
             "named": false,
             "value": "WITH"
@@ -2958,15 +4202,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Ii][Nn][Pp][Uu][Tt]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_input"
                 },
                 "named": false,
                 "value": "INPUT"
@@ -2974,15 +4211,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Oo][Uu][Tt][Pp][Uu][Tt]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_output"
                 },
                 "named": false,
                 "value": "OUTPUT"
@@ -2990,15 +4220,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Ee][Rr][Rr][Oo][Rr]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_error"
                 },
                 "named": false,
                 "value": "ERROR"
@@ -3013,15 +4236,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Nn][Oo][Rr][Mm][Aa][Ll]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_normal"
                   },
                   "named": false,
                   "value": "NORMAL"
@@ -3032,15 +4248,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Ss][Tt][Ee][Mm]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_stem"
                       },
                       "named": false,
                       "value": "STEM"
@@ -3066,15 +4275,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Ss][Tt][Rr][Ee][Aa][Mm]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_stream"
                       },
                       "named": false,
                       "value": "STREAM"
@@ -3101,15 +4303,8 @@
                             {
                               "type": "ALIAS",
                               "content": {
-                                "type": "TOKEN",
-                                "content": {
-                                  "type": "PREC",
-                                  "value": 1,
-                                  "content": {
-                                    "type": "PATTERN",
-                                    "value": "[Rr][Ee][Pp][Ll][Aa][Cc][Ee]"
-                                  }
-                                }
+                                "type": "SYMBOL",
+                                "name": "_kw_replace"
                               },
                               "named": false,
                               "value": "REPLACE"
@@ -3117,15 +4312,8 @@
                             {
                               "type": "ALIAS",
                               "content": {
-                                "type": "TOKEN",
-                                "content": {
-                                  "type": "PREC",
-                                  "value": 1,
-                                  "content": {
-                                    "type": "PATTERN",
-                                    "value": "[Aa][Pp][Pp][Ee][Nn][Dd]"
-                                  }
-                                }
+                                "type": "SYMBOL",
+                                "name": "_kw_append"
                               },
                               "named": false,
                               "value": "APPEND"
@@ -3145,15 +4333,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Uu][Ss][Ii][Nn][Gg]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_using"
                       },
                       "named": false,
                       "value": "USING"
@@ -3191,15 +4372,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Aa][Rr][Gg]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_arg"
             },
             "named": false,
             "value": "ARG"
@@ -3228,15 +4402,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Pp][Uu][Ll][Ll]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_pull"
             },
             "named": false,
             "value": "PULL"
@@ -3265,15 +4432,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Tt][Rr][Aa][Cc][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_trace"
             },
             "named": false,
             "value": "TRACE"
@@ -3290,15 +4450,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 2,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Vv][Aa][Ll][Uu][Ee]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_value"
                         },
                         "named": false,
                         "value": "VALUE"
@@ -3340,15 +4493,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Pp][Aa][Rr][Ss][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_parse"
             },
             "named": false,
             "value": "PARSE"
@@ -3361,15 +4507,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Uu][Pp][Pp][Ee][Rr]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_upper"
                   },
                   "named": false,
                   "value": "UPPER"
@@ -3377,15 +4516,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ll][Oo][Ww][Ee][Rr]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_lower"
                   },
                   "named": false,
                   "value": "LOWER"
@@ -3393,15 +4525,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Cc][Aa][Ss][Ee][Ll][Ee][Ss][Ss]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_caseless"
                   },
                   "named": false,
                   "value": "CASELESS"
@@ -3418,15 +4543,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Aa][Rr][Gg]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_arg"
                     },
                     "named": false,
                     "value": "ARG"
@@ -3451,15 +4569,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ll][Ii][Nn][Ee][Ii][Nn]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_linein"
                     },
                     "named": false,
                     "value": "LINEIN"
@@ -3484,15 +4595,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Pp][Uu][Ll][Ll]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_pull"
                     },
                     "named": false,
                     "value": "PULL"
@@ -3517,15 +4621,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ss][Oo][Uu][Rr][Cc][Ee]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_source"
                     },
                     "named": false,
                     "value": "SOURCE"
@@ -3550,15 +4647,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Vv][Ee][Rr][Ss][Ii][Oo][Nn]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_version"
                     },
                     "named": false,
                     "value": "VERSION"
@@ -3583,15 +4673,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Vv][Aa][Rr]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_var"
                     },
                     "named": false,
                     "value": "VAR"
@@ -3620,15 +4703,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Vv][Aa][Ll][Uu][Ee]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_value"
                     },
                     "named": false,
                     "value": "VALUE"
@@ -3640,15 +4716,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ww][Ii][Tt][Hh]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_with"
                     },
                     "named": false,
                     "value": "WITH"
@@ -3781,15 +4850,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Cc][Aa][Ll][Ll]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_call"
             },
             "named": false,
             "value": "CALL"
@@ -3803,15 +4865,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Oo][Nn]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_on"
                     },
                     "named": false,
                     "value": "ON"
@@ -3829,15 +4884,8 @@
                           {
                             "type": "ALIAS",
                             "content": {
-                              "type": "TOKEN",
-                              "content": {
-                                "type": "PREC",
-                                "value": 1,
-                                "content": {
-                                  "type": "PATTERN",
-                                  "value": "[Nn][Aa][Mm][Ee]"
-                                }
-                              }
+                              "type": "SYMBOL",
+                              "name": "_kw_name"
                             },
                             "named": false,
                             "value": "NAME"
@@ -3861,15 +4909,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Oo][Ff][Ff]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_off"
                     },
                     "named": false,
                     "value": "OFF"
@@ -3887,15 +4928,8 @@
                           {
                             "type": "ALIAS",
                             "content": {
-                              "type": "TOKEN",
-                              "content": {
-                                "type": "PREC",
-                                "value": 1,
-                                "content": {
-                                  "type": "PATTERN",
-                                  "value": "[Nn][Aa][Mm][Ee]"
-                                }
-                              }
+                              "type": "SYMBOL",
+                              "name": "_kw_name"
                             },
                             "named": false,
                             "value": "NAME"
@@ -4079,15 +5113,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Aa][Nn][Yy]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_any"
             },
             "named": false,
             "value": "ANY"
@@ -4095,15 +5122,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ee][Rr][Rr][Oo][Rr]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_error"
             },
             "named": false,
             "value": "ERROR"
@@ -4111,15 +5131,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ff][Aa][Ii][Ll][Uu][Rr][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_failure"
             },
             "named": false,
             "value": "FAILURE"
@@ -4127,15 +5140,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Hh][Aa][Ll][Tt]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_halt"
             },
             "named": false,
             "value": "HALT"
@@ -4143,15 +5149,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Nn][Oo][Vv][Aa][Ll][Uu][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_novalue"
             },
             "named": false,
             "value": "NOVALUE"
@@ -4159,15 +5158,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ss][Yy][Nn][Tt][Aa][Xx]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_syntax"
             },
             "named": false,
             "value": "SYNTAX"
@@ -4175,15 +5167,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Nn][Oo][Tt][Rr][Ee][Aa][Dd][Yy]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_notready"
             },
             "named": false,
             "value": "NOTREADY"
@@ -4191,15 +5176,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ll][Oo][Ss][Tt][Dd][Ii][Gg][Ii][Tt][Ss]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_lostdigits"
             },
             "named": false,
             "value": "LOSTDIGITS"
@@ -4210,15 +5188,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Uu][Ss][Ee][Rr]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_user"
                 },
                 "named": false,
                 "value": "USER"
@@ -4242,15 +5213,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ss][Ii][Gg][Nn][Aa][Ll]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_signal"
           },
           "named": false,
           "value": "SIGNAL"
@@ -4264,15 +5228,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Oo][Nn]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_on"
                   },
                   "named": false,
                   "value": "ON"
@@ -4290,15 +5247,8 @@
                         {
                           "type": "ALIAS",
                           "content": {
-                            "type": "TOKEN",
-                            "content": {
-                              "type": "PREC",
-                              "value": 1,
-                              "content": {
-                                "type": "PATTERN",
-                                "value": "[Nn][Aa][Mm][Ee]"
-                              }
-                            }
+                            "type": "SYMBOL",
+                            "name": "_kw_name"
                           },
                           "named": false,
                           "value": "NAME"
@@ -4322,15 +5272,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Oo][Ff][Ff]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_off"
                   },
                   "named": false,
                   "value": "OFF"
@@ -4348,15 +5291,8 @@
                         {
                           "type": "ALIAS",
                           "content": {
-                            "type": "TOKEN",
-                            "content": {
-                              "type": "PREC",
-                              "value": 1,
-                              "content": {
-                                "type": "PATTERN",
-                                "value": "[Nn][Aa][Mm][Ee]"
-                              }
-                            }
+                            "type": "SYMBOL",
+                            "name": "_kw_name"
                           },
                           "named": false,
                           "value": "NAME"
@@ -4380,15 +5316,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Vv][Aa][Ll][Uu][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_value"
                   },
                   "named": false,
                   "value": "VALUE"
@@ -4416,15 +5345,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ii][Ff]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_if"
             },
             "named": false,
             "value": "IF"
@@ -4468,15 +5390,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Tt][Hh][Ee][Nn]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_then"
             },
             "named": false,
             "value": "THEN"
@@ -4512,15 +5427,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ee][Ll][Ss][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_else"
             },
             "named": false,
             "value": "ELSE"
@@ -4559,15 +5467,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Dd][Oo]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_do"
                 },
                 "named": false,
                 "value": "DO"
@@ -4575,15 +5476,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Ll][Oo][Oo][Pp]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_loop"
                 },
                 "named": false,
                 "value": "LOOP"
@@ -4616,15 +5510,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ee][Nn][Dd]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_end"
             },
             "named": false,
             "value": "END"
@@ -4665,15 +5552,8 @@
             {
               "type": "ALIAS",
               "content": {
-                "type": "TOKEN",
-                "content": {
-                  "type": "PREC",
-                  "value": 1,
-                  "content": {
-                    "type": "PATTERN",
-                    "value": "[Ww][Hh][Ii][Ll][Ee]"
-                  }
-                }
+                "type": "SYMBOL",
+                "name": "_kw_while"
               },
               "named": false,
               "value": "WHILE"
@@ -4690,15 +5570,8 @@
             {
               "type": "ALIAS",
               "content": {
-                "type": "TOKEN",
-                "content": {
-                  "type": "PREC",
-                  "value": 1,
-                  "content": {
-                    "type": "PATTERN",
-                    "value": "[Uu][Nn][Tt][Ii][Ll]"
-                  }
-                }
+                "type": "SYMBOL",
+                "name": "_kw_until"
               },
               "named": false,
               "value": "UNTIL"
@@ -4715,15 +5588,8 @@
             {
               "type": "ALIAS",
               "content": {
-                "type": "TOKEN",
-                "content": {
-                  "type": "PREC",
-                  "value": 1,
-                  "content": {
-                    "type": "PATTERN",
-                    "value": "[Oo][Vv][Ee][Rr]"
-                  }
-                }
+                "type": "SYMBOL",
+                "name": "_kw_over"
               },
               "named": false,
               "value": "OVER"
@@ -4740,15 +5606,8 @@
             {
               "type": "ALIAS",
               "content": {
-                "type": "TOKEN",
-                "content": {
-                  "type": "PREC",
-                  "value": 1,
-                  "content": {
-                    "type": "PATTERN",
-                    "value": "[Ll][Aa][Bb][Ee][Ll]"
-                  }
-                }
+                "type": "SYMBOL",
+                "name": "_kw_label"
               },
               "named": false,
               "value": "LABEL"
@@ -4765,15 +5624,8 @@
             {
               "type": "ALIAS",
               "content": {
-                "type": "TOKEN",
-                "content": {
-                  "type": "PREC",
-                  "value": 1,
-                  "content": {
-                    "type": "PATTERN",
-                    "value": "[Cc][Oo][Uu][Nn][Tt][Ee][Rr]"
-                  }
-                }
+                "type": "SYMBOL",
+                "name": "_kw_counter"
               },
               "named": false,
               "value": "COUNTER"
@@ -4799,15 +5651,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ff][Oo][Rr][Ee][Vv][Ee][Rr]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_forever"
           },
           "named": false,
           "value": "FOREVER"
@@ -4852,15 +5697,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ww][Ii][Tt][Hh]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_with"
             },
             "named": false,
             "value": "WITH"
@@ -4874,15 +5712,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ii][Nn][Dd][Ee][Xx]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_index"
                     },
                     "named": false,
                     "value": "INDEX"
@@ -4907,15 +5738,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ii][Tt][Ee][Mm]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_item"
                     },
                     "named": false,
                     "value": "ITEM"
@@ -4934,15 +5758,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Oo][Vv][Ee][Rr]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_over"
             },
             "named": false,
             "value": "OVER"
@@ -4977,82 +5794,56 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ll][Oo][Oo][Pp]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_loop"
                   },
-                  "named": false,
-                  "value": "LOOP"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Cc][Oo][Uu][Nn][Tt][Ee][Rr]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_counter"
                   },
-                  "named": false,
-                  "value": "COUNTER"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ll][Aa][Bb][Ee][Ll]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_label"
                   },
-                  "named": false,
-                  "value": "LABEL"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Oo][Vv][Ee][Rr]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_over"
                   },
-                  "named": false,
-                  "value": "OVER"
+                  "named": true,
+                  "value": "identifier"
                 },
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ww][Ii][Tt][Hh]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_with"
                   },
-                  "named": false,
-                  "value": "WITH"
+                  "named": true,
+                  "value": "identifier"
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_kw_end"
+                  },
+                  "named": true,
+                  "value": "identifier"
                 }
               ]
             }
@@ -5074,15 +5865,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Tt][Oo]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_to"
                     },
                     "named": false,
                     "value": "TO"
@@ -5107,15 +5891,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Bb][Yy]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_by"
                     },
                     "named": false,
                     "value": "BY"
@@ -5140,15 +5917,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ff][Oo][Rr]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_for"
                     },
                     "named": false,
                     "value": "FOR"
@@ -5173,15 +5943,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ss][Ee][Ll][Ee][Cc][Tt]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_select"
           },
           "named": false,
           "value": "SELECT"
@@ -5239,15 +6002,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ee][Nn][Dd]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_end"
           },
           "named": false,
           "value": "END"
@@ -5263,15 +6019,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ww][Hh][Ee][Nn]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_when"
             },
             "named": false,
             "value": "WHEN"
@@ -5283,15 +6032,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Tt][Hh][Ee][Nn]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_then"
             },
             "named": false,
             "value": "THEN"
@@ -5327,15 +6069,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Oo][Tt][Hh][Ee][Rr][Ww][Ii][Ss][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_otherwise"
             },
             "named": false,
             "value": "OTHERWISE"
@@ -5368,15 +6103,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Uu][Ss][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_use"
             },
             "named": false,
             "value": "USE"
@@ -5390,15 +6118,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ll][Oo][Cc][Aa][Ll]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_local"
                     },
                     "named": false,
                     "value": "LOCAL"
@@ -5421,15 +6142,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Ss][Tt][Rr][Ii][Cc][Tt]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_strict"
                         },
                         "named": false,
                         "value": "STRICT"
@@ -5442,15 +6156,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Aa][Rr][Gg]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_arg"
                     },
                     "named": false,
                     "value": "ARG"
@@ -5579,15 +6286,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ee][Xx][Pp][Oo][Ss][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_expose"
             },
             "named": false,
             "value": "EXPOSE"
@@ -5633,15 +6333,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Gg][Uu][Aa][Rr][Dd]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_guard"
             },
             "named": false,
             "value": "GUARD"
@@ -5655,15 +6348,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Oo][Nn]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_on"
                     },
                     "named": false,
                     "value": "ON"
@@ -5671,15 +6357,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Oo][Ff][Ff]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_off"
                     },
                     "named": false,
                     "value": "OFF"
@@ -5700,15 +6379,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ww][Hh][Ee][Nn]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_when"
                     },
                     "named": false,
                     "value": "WHEN"
@@ -5736,15 +6408,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ff][Oo][Rr][Ww][Aa][Rr][Dd]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_forward"
             },
             "named": false,
             "value": "FORWARD"
@@ -5757,15 +6422,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Cc][Oo][Nn][Tt][Ii][Nn][Uu][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_continue"
                   },
                   "named": false,
                   "value": "CONTINUE"
@@ -5776,15 +6434,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Tt][Oo]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_to"
                       },
                       "named": false,
                       "value": "TO"
@@ -5801,15 +6452,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Mm][Ee][Ss][Ss][Aa][Gg][Ee]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_message"
                       },
                       "named": false,
                       "value": "MESSAGE"
@@ -5826,15 +6470,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Cc][Ll][Aa][Ss][Ss]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_class"
                       },
                       "named": false,
                       "value": "CLASS"
@@ -5851,15 +6488,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Aa][Rr][Gg][Uu][Mm][Ee][Nn][Tt][Ss]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_arguments"
                       },
                       "named": false,
                       "value": "ARGUMENTS"
@@ -5876,15 +6506,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Aa][Rr][Rr][Aa][Yy]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_array"
                       },
                       "named": false,
                       "value": "ARRAY"
@@ -5910,15 +6533,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Rr][Ee][Pp][Ll][Yy]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_reply"
             },
             "named": false,
             "value": "REPLY"
@@ -5947,15 +6563,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Rr][Aa][Ii][Ss][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_raise"
             },
             "named": false,
             "value": "RAISE"
@@ -5986,15 +6595,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Ee][Rr][Rr][Oo][Rr]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_error"
                 },
                 "named": false,
                 "value": "ERROR"
@@ -6019,15 +6621,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Ff][Aa][Ii][Ll][Uu][Rr][Ee]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_failure"
                 },
                 "named": false,
                 "value": "FAILURE"
@@ -6049,15 +6644,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Hh][Aa][Ll][Tt]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_halt"
             },
             "named": false,
             "value": "HALT"
@@ -6065,15 +6653,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Ll][Oo][Ss][Tt][Dd][Ii][Gg][Ii][Tt][Ss]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_lostdigits"
             },
             "named": false,
             "value": "LOSTDIGITS"
@@ -6084,15 +6665,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Nn][Oo][Mm][Ee][Tt][Hh][Oo][Dd]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_nomethod"
                 },
                 "named": false,
                 "value": "NOMETHOD"
@@ -6123,15 +6697,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Nn][Oo][Ss][Tt][Rr][Ii][Nn][Gg]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_nostring"
             },
             "named": false,
             "value": "NOSTRING"
@@ -6142,15 +6709,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Nn][Oo][Tt][Rr][Ee][Aa][Dd][Yy]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_notready"
                 },
                 "named": false,
                 "value": "NOTREADY"
@@ -6181,15 +6741,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Nn][Oo][Vv][Aa][Ll][Uu][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_novalue"
             },
             "named": false,
             "value": "NOVALUE"
@@ -6200,15 +6753,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Ss][Yy][Nn][Tt][Aa][Xx]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_syntax"
                 },
                 "named": false,
                 "value": "SYNTAX"
@@ -6225,15 +6771,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Uu][Ss][Ee][Rr]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_user"
                 },
                 "named": false,
                 "value": "USER"
@@ -6247,15 +6786,8 @@
           {
             "type": "ALIAS",
             "content": {
-              "type": "TOKEN",
-              "content": {
-                "type": "PREC",
-                "value": 1,
-                "content": {
-                  "type": "PATTERN",
-                  "value": "[Pp][Rr][Oo][Pp][Aa][Gg][Aa][Tt][Ee]"
-                }
-              }
+              "type": "SYMBOL",
+              "name": "_kw_propagate"
             },
             "named": false,
             "value": "PROPAGATE"
@@ -6275,15 +6807,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Aa][Dd][Dd][Ii][Tt][Ii][Oo][Nn][Aa][Ll]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_additional"
                 },
                 "named": false,
                 "value": "ADDITIONAL"
@@ -6300,15 +6825,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Aa][Rr][Rr][Aa][Yy]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_array"
                 },
                 "named": false,
                 "value": "ARRAY"
@@ -6325,15 +6843,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Dd][Ee][Ss][Cc][Rr][Ii][Pp][Tt][Ii][Oo][Nn]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_description"
                 },
                 "named": false,
                 "value": "DESCRIPTION"
@@ -6350,15 +6861,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Ee][Xx][Ii][Tt]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_exit"
                 },
                 "named": false,
                 "value": "EXIT"
@@ -6383,15 +6887,8 @@
               {
                 "type": "ALIAS",
                 "content": {
-                  "type": "TOKEN",
-                  "content": {
-                    "type": "PREC",
-                    "value": 1,
-                    "content": {
-                      "type": "PATTERN",
-                      "value": "[Rr][Ee][Tt][Uu][Rr][Nn]"
-                    }
-                  }
+                  "type": "SYMBOL",
+                  "name": "_kw_return"
                 },
                 "named": false,
                 "value": "RETURN"
@@ -6473,15 +6970,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ee][Xx][Tt][Ee][Rr][Nn][Aa][Ll]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_external"
           },
           "named": false,
           "value": "EXTERNAL"
@@ -6530,15 +7020,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Aa][Bb][Ss][Tt][Rr][Aa][Cc][Tt]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_abstract"
                   },
                   "named": false,
                   "value": "ABSTRACT"
@@ -6549,15 +7032,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Mm][Ee][Tt][Aa][Cc][Ll][Aa][Ss][Ss]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_metaclass"
                       },
                       "named": false,
                       "value": "METACLASS"
@@ -6574,15 +7050,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Pp][Rr][Ii][Vv][Aa][Tt][Ee]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_private"
                       },
                       "named": false,
                       "value": "PRIVATE"
@@ -6590,15 +7059,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Pp][Uu][Bb][Ll][Ii][Cc]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_public"
                       },
                       "named": false,
                       "value": "PUBLIC"
@@ -6611,15 +7073,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Mm][Ii][Xx][Ii][Nn][Cc][Ll][Aa][Ss][Ss]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_mixinclass"
                       },
                       "named": false,
                       "value": "MIXINCLASS"
@@ -6636,15 +7091,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Ss][Uu][Bb][Cc][Ll][Aa][Ss][Ss]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_subclass"
                       },
                       "named": false,
                       "value": "SUBCLASS"
@@ -6667,15 +7115,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ii][Nn][Hh][Ee][Rr][Ii][Tt]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_inherit"
                     },
                     "named": false,
                     "value": "INHERIT"
@@ -6735,15 +7176,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Aa][Bb][Ss][Tt][Rr][Aa][Cc][Tt]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_abstract"
                   },
                   "named": false,
                   "value": "ABSTRACT"
@@ -6751,15 +7185,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Aa][Tt][Tt][Rr][Ii][Bb][Uu][Tt][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_attribute"
                   },
                   "named": false,
                   "value": "ATTRIBUTE"
@@ -6767,15 +7194,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Cc][Ll][Aa][Ss][Ss]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_class"
                   },
                   "named": false,
                   "value": "CLASS"
@@ -6783,15 +7203,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Gg][Uu][Aa][Rr][Dd][Ee][Dd]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_guarded"
                   },
                   "named": false,
                   "value": "GUARDED"
@@ -6799,15 +7212,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Aa][Cc][Kk][Aa][Gg][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_package"
                   },
                   "named": false,
                   "value": "PACKAGE"
@@ -6815,15 +7221,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Rr][Ii][Vv][Aa][Tt][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_private"
                   },
                   "named": false,
                   "value": "PRIVATE"
@@ -6831,15 +7230,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Rr][Oo][Tt][Ee][Cc][Tt][Ee][Dd]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_protected"
                   },
                   "named": false,
                   "value": "PROTECTED"
@@ -6847,15 +7239,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Uu][Bb][Ll][Ii][Cc]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_public"
                   },
                   "named": false,
                   "value": "PUBLIC"
@@ -6863,15 +7248,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Uu][Nn][Gg][Uu][Aa][Rr][Dd][Ee][Dd]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_unguarded"
                   },
                   "named": false,
                   "value": "UNGUARDED"
@@ -6879,15 +7257,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Uu][Nn][Pp][Rr][Oo][Tt][Ee][Cc][Tt][Ee][Dd]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_unprotected"
                   },
                   "named": false,
                   "value": "UNPROTECTED"
@@ -6898,15 +7269,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Dd][Ee][Ll][Ee][Gg][Aa][Tt][Ee]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_delegate"
                       },
                       "named": false,
                       "value": "DELEGATE"
@@ -6965,15 +7329,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Aa][Bb][Ss][Tt][Rr][Aa][Cc][Tt]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_abstract"
                   },
                   "named": false,
                   "value": "ABSTRACT"
@@ -6981,15 +7338,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Cc][Ll][Aa][Ss][Ss]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_class"
                   },
                   "named": false,
                   "value": "CLASS"
@@ -6997,15 +7347,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Gg][Ee][Tt]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_get"
                   },
                   "named": false,
                   "value": "GET"
@@ -7013,15 +7356,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Gg][Uu][Aa][Rr][Dd][Ee][Dd]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_guarded"
                   },
                   "named": false,
                   "value": "GUARDED"
@@ -7029,15 +7365,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Aa][Cc][Kk][Aa][Gg][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_package"
                   },
                   "named": false,
                   "value": "PACKAGE"
@@ -7045,15 +7374,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Rr][Ii][Vv][Aa][Tt][Ee]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_private"
                   },
                   "named": false,
                   "value": "PRIVATE"
@@ -7061,15 +7383,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Rr][Oo][Tt][Ee][Cc][Tt][Ee][Dd]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_protected"
                   },
                   "named": false,
                   "value": "PROTECTED"
@@ -7077,15 +7392,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Pp][Uu][Bb][Ll][Ii][Cc]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_public"
                   },
                   "named": false,
                   "value": "PUBLIC"
@@ -7093,15 +7401,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Ss][Ee][Tt]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_set"
                   },
                   "named": false,
                   "value": "SET"
@@ -7109,15 +7410,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Uu][Nn][Gg][Uu][Aa][Rr][Dd][Ee][Dd]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_unguarded"
                   },
                   "named": false,
                   "value": "UNGUARDED"
@@ -7125,15 +7419,8 @@
                 {
                   "type": "ALIAS",
                   "content": {
-                    "type": "TOKEN",
-                    "content": {
-                      "type": "PREC",
-                      "value": 1,
-                      "content": {
-                        "type": "PATTERN",
-                        "value": "[Uu][Nn][Pp][Rr][Oo][Tt][Ee][Cc][Tt][Ee][Dd]"
-                      }
-                    }
+                    "type": "SYMBOL",
+                    "name": "_kw_unprotected"
                   },
                   "named": false,
                   "value": "UNPROTECTED"
@@ -7144,15 +7431,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Dd][Ee][Ll][Ee][Gg][Aa][Tt][Ee]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_delegate"
                       },
                       "named": false,
                       "value": "DELEGATE"
@@ -7294,15 +7574,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Dd][Ii][Gg][Ii][Tt][Ss]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_digits"
                       },
                       "named": false,
                       "value": "DIGITS"
@@ -7319,15 +7592,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Ff][Uu][Zz][Zz]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_fuzz"
                       },
                       "named": false,
                       "value": "FUZZ"
@@ -7344,15 +7610,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Ff][Oo][Rr][Mm]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_form"
                       },
                       "named": false,
                       "value": "FORM"
@@ -7363,15 +7622,8 @@
                         {
                           "type": "ALIAS",
                           "content": {
-                            "type": "TOKEN",
-                            "content": {
-                              "type": "PREC",
-                              "value": 1,
-                              "content": {
-                                "type": "PATTERN",
-                                "value": "[Ss][Cc][Ii][Ee][Nn][Tt][Ii][Ff][Ii][Cc]"
-                              }
-                            }
+                            "type": "SYMBOL",
+                            "name": "_kw_scientific"
                           },
                           "named": false,
                           "value": "SCIENTIFIC"
@@ -7379,15 +7631,8 @@
                         {
                           "type": "ALIAS",
                           "content": {
-                            "type": "TOKEN",
-                            "content": {
-                              "type": "PREC",
-                              "value": 1,
-                              "content": {
-                                "type": "PATTERN",
-                                "value": "[Ee][Nn][Gg][Ii][Nn][Ee][Ee][Rr][Ii][Nn][Gg]"
-                              }
-                            }
+                            "type": "SYMBOL",
+                            "name": "_kw_engineering"
                           },
                           "named": false,
                           "value": "ENGINEERING"
@@ -7402,15 +7647,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Tt][Rr][Aa][Cc][Ee]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_trace"
                       },
                       "named": false,
                       "value": "TRACE"
@@ -7437,15 +7675,8 @@
                             {
                               "type": "ALIAS",
                               "content": {
-                                "type": "TOKEN",
-                                "content": {
-                                  "type": "PREC",
-                                  "value": 1,
-                                  "content": {
-                                    "type": "PATTERN",
-                                    "value": "[Cc][Oo][Nn][Dd][Ii][Tt][Ii][Oo][Nn]"
-                                  }
-                                }
+                                "type": "SYMBOL",
+                                "name": "_kw_condition"
                               },
                               "named": false,
                               "value": "CONDITION"
@@ -7453,15 +7684,8 @@
                             {
                               "type": "ALIAS",
                               "content": {
-                                "type": "TOKEN",
-                                "content": {
-                                  "type": "PREC",
-                                  "value": 1,
-                                  "content": {
-                                    "type": "PATTERN",
-                                    "value": "[Ss][Yy][Nn][Tt][Aa][Xx]"
-                                  }
-                                }
+                                "type": "SYMBOL",
+                                "name": "_kw_syntax"
                               },
                               "named": false,
                               "value": "SYNTAX"
@@ -7481,15 +7705,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Ss][Oo][Uu][Rr][Cc][Ee]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_source"
                       },
                       "named": false,
                       "value": "SOURCE"
@@ -7497,15 +7714,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Nn][Oo][Ss][Oo][Uu][Rr][Cc][Ee]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_nosource"
                       },
                       "named": false,
                       "value": "NOSOURCE"
@@ -7518,15 +7728,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Pp][Rr][Oo][Ll][Oo][Gg]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_prolog"
                       },
                       "named": false,
                       "value": "PROLOG"
@@ -7534,15 +7737,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Nn][Oo][Pp][Rr][Oo][Ll][Oo][Gg]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_noprolog"
                       },
                       "named": false,
                       "value": "NOPROLOG"
@@ -7561,15 +7757,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Aa][Ll][Ll]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_all"
           },
           "named": false,
           "value": "ALL"
@@ -7577,15 +7766,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ee][Rr][Rr][Oo][Rr]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_error"
           },
           "named": false,
           "value": "ERROR"
@@ -7593,15 +7775,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ff][Aa][Ii][Ll][Uu][Rr][Ee]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_failure"
           },
           "named": false,
           "value": "FAILURE"
@@ -7609,15 +7784,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Ll][Oo][Ss][Tt][Dd][Ii][Gg][Ii][Tt][Ss]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_lostdigits"
           },
           "named": false,
           "value": "LOSTDIGITS"
@@ -7625,15 +7793,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Nn][Oo][Ss][Tt][Rr][Ii][Nn][Gg]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_nostring"
           },
           "named": false,
           "value": "NOSTRING"
@@ -7641,15 +7802,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Nn][Oo][Tt][Rr][Ee][Aa][Dd][Yy]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_notready"
           },
           "named": false,
           "value": "NOTREADY"
@@ -7657,15 +7811,8 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[Nn][Oo][Vv][Aa][Ll][Uu][Ee]"
-              }
-            }
+            "type": "SYMBOL",
+            "name": "_kw_novalue"
           },
           "named": false,
           "value": "NOVALUE"
@@ -7711,15 +7858,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ll][Ii][Bb][Rr][Aa][Rr][Yy]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_library"
                     },
                     "named": false,
                     "value": "LIBRARY"
@@ -7730,15 +7870,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Nn][Aa][Mm][Ee][Ss][Pp][Aa][Cc][Ee]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_namespace"
                         },
                         "named": false,
                         "value": "NAMESPACE"
@@ -7800,15 +7933,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Pp][Rr][Ii][Vv][Aa][Tt][Ee]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_private"
                       },
                       "named": false,
                       "value": "PRIVATE"
@@ -7816,15 +7942,8 @@
                     {
                       "type": "ALIAS",
                       "content": {
-                        "type": "TOKEN",
-                        "content": {
-                          "type": "PREC",
-                          "value": 1,
-                          "content": {
-                            "type": "PATTERN",
-                            "value": "[Pp][Uu][Bb][Ll][Ii][Cc]"
-                          }
-                        }
+                        "type": "SYMBOL",
+                        "name": "_kw_public"
                       },
                       "named": false,
                       "value": "PUBLIC"
@@ -7875,15 +7994,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Aa][Tt][Tt][Rr][Ii][Bb][Uu][Tt][Ee]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_attribute"
                         },
                         "named": false,
                         "value": "ATTRIBUTE"
@@ -7900,15 +8012,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Cc][Ll][Aa][Ss][Ss]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_class"
                         },
                         "named": false,
                         "value": "CLASS"
@@ -7925,15 +8030,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Cc][Oo][Nn][Ss][Tt][Aa][Nn][Tt]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_constant"
                         },
                         "named": false,
                         "value": "CONSTANT"
@@ -7950,15 +8048,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Mm][Ee][Tt][Hh][Oo][Dd]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_method"
                         },
                         "named": false,
                         "value": "METHOD"
@@ -7975,15 +8066,8 @@
                       {
                         "type": "ALIAS",
                         "content": {
-                          "type": "TOKEN",
-                          "content": {
-                            "type": "PREC",
-                            "value": 1,
-                            "content": {
-                              "type": "PATTERN",
-                              "value": "[Rr][Oo][Uu][Tt][Ii][Nn][Ee]"
-                            }
-                          }
+                          "type": "SYMBOL",
+                          "name": "_kw_routine"
                         },
                         "named": false,
                         "value": "ROUTINE"
@@ -7997,15 +8081,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Pp][Aa][Cc][Kk][Aa][Gg][Ee]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_package"
                     },
                     "named": false,
                     "value": "PACKAGE"
@@ -8118,15 +8195,8 @@
                   {
                     "type": "ALIAS",
                     "content": {
-                      "type": "TOKEN",
-                      "content": {
-                        "type": "PREC",
-                        "value": 1,
-                        "content": {
-                          "type": "PATTERN",
-                          "value": "[Ee][Nn][Dd]"
-                        }
-                      }
+                      "type": "SYMBOL",
+                      "name": "_kw_end"
                     },
                     "named": false,
                     "value": "END"

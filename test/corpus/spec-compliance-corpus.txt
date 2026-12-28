@@ -1,0 +1,421 @@
+==================
+Keyword case permutations are a single token
+==================
+
+sAy 'one'
+SaY "two"
+sAY 2 + 2
+iF 1 tHeN sAy 'yes' eLsE sAy 'no'
+
+---
+
+(program
+  (say_instruction
+    (expr
+      (postfix_expr
+        (string))))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (string))))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (number))
+      (postfix_expr
+        (number))))
+  (if_statement
+    (expr
+      (postfix_expr
+        (number)))
+    (then_branch
+      (say_instruction
+        (expr
+          (postfix_expr
+            (string)))))
+    (else_branch
+      (say_instruction
+        (expr
+          (postfix_expr
+            (string)))))))
+
+==================
+Keyword assignments to every clause-start instruction keyword
+==================
+
+say = 5
+exit = 1
+return = 2
+push = 3
+queue = 4
+drop = 5
+trace = 6
+leave = 7
+iterate = 8
+nop = 9
+interpret = 10
+numeric = 11
+address = 'cms'
+select = 12
+guard = 13
+raise = 14
+forward = 15
+expose = 16
+use = 17
+options = 18
+procedure = 19
+parse = 20
+arg = 21
+pull = 22
+if = 23
+do = 24
+loop = 25
+call = 26
+signal = 27
+reply = 28
+upper = 29
+
+---
+
+(program
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (string))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number)))))
+
+==================
+Keyword spellings as labels
+==================
+
+say:
+exit:
+trace:
+drop:
+nop:
+x = 1
+
+---
+
+(program
+  (label
+    (identifier))
+  (label
+    (identifier))
+  (label
+    (identifier))
+  (label
+    (identifier))
+  (label
+    (identifier))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (number)))))
+
+==================
+ARG instruction reachable; keyword followed by ( stays an instruction
+==================
+
+arg first rest
+parse arg a b
+sAy(1)
+exit(2)
+
+---
+
+(program
+  (arg_instruction
+    (parse_template
+      (identifier)
+      (identifier)))
+  (parse_instruction
+    (parse_template
+      (identifier)
+      (identifier)))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (number))))))))
+  (exit_instruction
+    (expr
+      (postfix_expr
+        (paren_or_args
+          (args_inner
+            (expr
+              (postfix_expr
+                (number)))))))))
+
+==================
+END as loop control variable (the do-spec is not a clause start)
+==================
+
+do end = 1 to 3
+  say end
+end
+
+---
+
+(program
+  (do_block
+    (loop_control
+      (identifier)
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number))))
+    (say_instruction))
+  (command
+    (identifier)))
+
+==================
+Mixed-case control keywords and PARSE/TRACE sources
+==================
+
+Do I = 1 tO 9 bY 2 wHiLe I < 8
+  SaY I
+eNd
+pArSe VaLuE 1 wItH a b
+tRaCe VaLuE x
+
+---
+
+(program
+  (do_block
+    (loop_control
+      (identifier)
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number)))
+      (expr
+        (postfix_expr
+          (number))))
+    (expr
+      (postfix_expr
+        (identifier))
+      (postfix_expr
+        (number)))
+    (say_instruction
+      (expr
+        (postfix_expr
+          (identifier)))))
+  (parse_instruction
+    (expr
+      (postfix_expr
+        (number)))
+    (parse_template
+      (identifier)
+      (identifier)))
+  (trace_instruction
+    (expr
+      (postfix_expr
+        (identifier)))))
+
+==================
+Mixed-case directives
+==================
+
+::cLaSs mixedcase
+::MeThOd run
+  eXiT
+
+---
+
+(program
+  (class_directive
+    (identifier))
+  (method_directive
+    (identifier))
+  (exit_instruction))
+
+==================
+Keywords as variable terms in expressions
+==================
+
+x = say
+say then
+y = use
+z = loop
+
+---
+
+(program
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (identifier))))
+  (say_instruction
+    (expr
+      (postfix_expr
+        (identifier))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (identifier))))
+  (assignment
+    (identifier)
+    (expr
+      (postfix_expr
+        (identifier)))))
