@@ -1,6 +1,6 @@
 {
   "name": "tree-sitter-rexx",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Tree-sitter grammar for classic Rexx and ooRexx",
   "license": "GPL-3.0-or-later",
   "author": "Igor Anikeev",

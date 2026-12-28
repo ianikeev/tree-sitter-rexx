@@ -16,7 +16,7 @@
     }
   ],
   "metadata": {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "license": "GPL-3.0-or-later",
     "description": "Tree-sitter grammar for classic Rexx and ooRexx",
     "authors": [
