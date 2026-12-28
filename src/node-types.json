@@ -351,6 +351,58 @@
         "required": true,
         "types": [
           {
+            "type": "ADDRESS",
+            "named": false
+          },
+          {
+            "type": "DROP",
+            "named": false
+          },
+          {
+            "type": "EXIT",
+            "named": false
+          },
+          {
+            "type": "INTERPRET",
+            "named": false
+          },
+          {
+            "type": "ITERATE",
+            "named": false
+          },
+          {
+            "type": "LEAVE",
+            "named": false
+          },
+          {
+            "type": "NOP",
+            "named": false
+          },
+          {
+            "type": "NUMERIC",
+            "named": false
+          },
+          {
+            "type": "PUSH",
+            "named": false
+          },
+          {
+            "type": "QUEUE",
+            "named": false
+          },
+          {
+            "type": "RETURN",
+            "named": false
+          },
+          {
+            "type": "SELECT",
+            "named": false
+          },
+          {
+            "type": "TRACE",
+            "named": false
+          },
+          {
             "type": "identifier",
             "named": true
           },
@@ -972,6 +1024,34 @@
         "multiple": false,
         "required": true,
         "types": [
+          {
+            "type": "ADDRESS",
+            "named": false
+          },
+          {
+            "type": "DROP",
+            "named": false
+          },
+          {
+            "type": "EXIT",
+            "named": false
+          },
+          {
+            "type": "NOP",
+            "named": false
+          },
+          {
+            "type": "NUMERIC",
+            "named": false
+          },
+          {
+            "type": "SELECT",
+            "named": false
+          },
+          {
+            "type": "TRACE",
+            "named": false
+          },
           {
             "type": "identifier",
             "named": true

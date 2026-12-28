@@ -65,40 +65,40 @@
  */
 
 /**
- * Build a case-insensitive keyword token aliased to its canonical
+ * Build a fully case-insensitive regex for a keyword: one character
+ * class per letter matches every case permutation (SAY, Say, say, sAY,
+ * SAy, sAy, SaY, saY, ...).  Non-letters are escaped literally.
+ */
+function ciPattern(word) {
+  return word.split('').map((ch) => {
+    const lower = ch.toLowerCase();
+    const upper = ch.toUpperCase();
+    if (lower !== upper) return `[${upper}${lower}]`;
+    return ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }).join('');
+}
+
+/**
+ * Build a fully case-insensitive keyword token aliased to its canonical
  * uppercase spelling, e.g. kw('SAY') matches say/Say/sAy/... and appears
  * in the tree as the anonymous node `SAY`.
  */
 function kw(word, lexPrec) {
   const upper = word.toUpperCase();
-  const lower = word.toLowerCase();
-  const cap = lower.replace(/([a-z])/, (m) => m.toUpperCase());
-  // Three case variants (UPPER, Capitalized, lower) declared as literal
-  // strings.  Because the grammar declares `word: $ => $.identifier`,
-  // tree-sitter extracts these literals as keywords: they are recognised
-  // only where the grammar expects a keyword, and lex as ordinary
-  // identifiers everywhere else — exactly Rexx's contextual-keyword
-  // semantics.  The alias canonicalises the tree node to the uppercase
-  // spelling so queries need only one form.
-  //
-  // An optional lexical precedence lifts the keyword above other tokens
-  // at the same start position; VALUE uses 2 so that `trace value expr`
-  // keeps its VALUE keyword against the trace_setting token (prec 1).
-  const variants = choice(...new Set([upper, cap, lower]));
+  // A regex token cannot take part in keyword extraction, so the lexical
+  // precedence (default 1) takes over its tie-breaking job: in a parser
+  // state that accepts both the keyword and the `word` identifier, the
+  // keyword wins, exactly as keyword extraction would decide for a
+  // literal token.  In states that expect only the identifier, this
+  // token is simply not matched — that is the contextual-keyword rule.
+  const re = new RegExp(ciPattern(upper));
   return lexPrec
-    ? alias(token(prec(lexPrec, variants)), upper)
-    : alias(variants, upper);
+    ? alias(token(prec(lexPrec, re)), upper)
+    : alias(token(prec(1, re)), upper);
 }
 
 function contextualKw($, word) {
-  const upper = word.toUpperCase();
-  const lower = word.toLowerCase();
-  const cap = lower.replace(/([a-z])/, (m) => m.toUpperCase());
-
-  return alias(
-    choice(...new Set([upper, cap, lower])),
-    $.identifier,
-  );
+  return alias(new RegExp(ciPattern(word.toUpperCase())), $.identifier);
 }
 
 module.exports = grammar({
@@ -359,6 +359,20 @@ module.exports = grammar({
         contextualKw($, 'RAISE'),
         contextualKw($, 'FORWARD'),
         contextualKw($, 'OPTIONS'),
+        alias($._kw_say, $.identifier),
+        kw('EXIT'),
+        kw('RETURN'),
+        kw('PUSH'),
+        kw('QUEUE'),
+        kw('DROP'),
+        kw('TRACE'),
+        kw('LEAVE'),
+        kw('ITERATE'),
+        kw('NOP'),
+        kw('INTERPRET'),
+        kw('NUMERIC'),
+        kw('ADDRESS'),
+        kw('SELECT'),
         $.message_assignment,
       )),
       field('op', choice(
@@ -391,7 +405,17 @@ module.exports = grammar({
     ),
 
     label: $ => prec(-1, seq(
-      field('name', $.identifier),
+      field('name', choice(
+        $.identifier,
+        alias($._kw_say, $.identifier),
+        kw('EXIT'),
+        kw('DROP'),
+        kw('TRACE'),
+        kw('SELECT'),
+        kw('NUMERIC'),
+        kw('ADDRESS'),
+        kw('NOP'),
+      )),
       ':',
     )),
 
@@ -453,7 +477,9 @@ module.exports = grammar({
       $.use_instruction,
     ),
 
-    say_instruction: $ => prec.right(seq(kw('SAY'), optional($.expr))),
+    _kw_say: $ => token(prec(1, /[sS][aA][yY]/)),
+
+    say_instruction: $ => prec.right(seq(alias($._kw_say, 'SAY'), optional($.expr))),
 
     exit_instruction: $ => prec.right(seq(kw('EXIT'), optional($.expr))),
 
