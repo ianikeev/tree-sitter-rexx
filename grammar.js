@@ -46,8 +46,6 @@
  *   - the clause continuation: a trailing comma before end-of-line.
  *
  * Known limitations (documented in README.md):
- *   - ooRexx `--` line comments are not tokenised (ambiguous with the
- *     subtraction operator in classic files),
  *   - a bare ooRexx instruction word at clause start is interpreted as
  *     an instruction where that word has a valid instruction form;
  *     contextual use as a command remains ambiguous,

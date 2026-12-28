@@ -7,10 +7,10 @@
 ; GNU GPL, version 3 or later.  See the LICENSE file in the repository
 ; root for details.
 ;
-; Node names mirror grammar.js.  Keywords are anonymous nodes written in
-; their canonical uppercase spelling (the grammar aliases the three case
-; variants to those names), so queries are case-independent.
-
+; Node names mirror grammar.js. Ordinary keywords are anonymous nodes
+; written in canonical uppercase spelling. Contextual ooRexx instruction
+; words are aliased to identifier in symbol contexts, so they retain
+; identifier highlighting there.
 ; ---- comments ----
 
 (block_comment) @comment

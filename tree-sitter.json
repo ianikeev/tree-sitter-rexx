@@ -16,9 +16,9 @@
     }
   ],
   "metadata": {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "license": "GPL-3.0-or-later",
-    "description": "Rexx grammar for tree-sitter (classic Rexx plus complete ooRexx 5.0 support)",
+    "description": "Tree-sitter grammar for classic Rexx and ooRexx",
     "authors": [
       {
         "name": "Igor Anikeev"
